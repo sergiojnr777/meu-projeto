@@ -1,0 +1,5301 @@
+[
+  {
+    "portugues": "a",
+    "tupi": "SOMBRA",
+    "tupi_completo": "SOMBRA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'a'"
+  },
+  {
+    "portugues": "experimentar",
+    "tupi": "A'AGÁ",
+    "tupi_completo": "A'AGÁ [PY] [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'experimentar'"
+  },
+  {
+    "portugues": "ele / ela",
+    "tupi": "A'E",
+    "tupi_completo": "A'E",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'ele / ela'"
+  },
+  {
+    "portugues": "depois",
+    "tupi": "A'EGWI",
+    "tupi_completo": "A'EGWI / ANGUE'WÉ / ANGUE WE [PI] / AÉGUI [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'depois'"
+  },
+  {
+    "portugues": "mãe",
+    "tupi": "A'I",
+    "tupi_completo": "A'I [PI] / TSY [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'mãe'"
+  },
+  {
+    "portugues": "é igual",
+    "tupi": "AẼRI",
+    "tupi_completo": "AẼRI [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'é igual'"
+  },
+  {
+    "portugues": "cabelo / pêlo",
+    "tupi": "A'WY",
+    "tupi_completo": "A'WY [BA] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'cabelo / pêlo'"
+  },
+  {
+    "portugues": "vejo",
+    "tupi": "AETXA",
+    "tupi_completo": "AETXA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'vejo'"
+  },
+  {
+    "portugues": "fruta",
+    "tupi": "AÁ",
+    "tupi_completo": "AÁ / YWYRA'A [BA] / WYRA'A / YWYRA'Á",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'fruta'"
+  },
+  {
+    "portugues": "aquilo / aquele",
+    "tupi": "AÉWA",
+    "tupi_completo": "AÉWA / AKOIWA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'aquilo / aquele'"
+  },
+  {
+    "portugues": "serve",
+    "tupi": "AEWE",
+    "tupi_completo": "AEWE [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'serve'"
+  },
+  {
+    "portugues": "onde eu fui?",
+    "tupi": "AAGWÉ",
+    "tupi_completo": "AAGWÉ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'onde eu fui?'"
+  },
+  {
+    "portugues": "já fui / eu já estou indo",
+    "tupi": "ÁAMA",
+    "tupi_completo": "ÁAMA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'já fui / eu já estou indo'"
+  },
+  {
+    "portugues": "eu vou",
+    "tupi": "AATÁ",
+    "tupi_completo": "AATÁ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'eu vou'"
+  },
+  {
+    "portugues": "esperar",
+    "tupi": "ABERAÉ",
+    "tupi_completo": "ABERAÉ [BA] / MANIÃ [PY] / ÃRÕ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'esperar'"
+  },
+  {
+    "portugues": "vou embora",
+    "tupi": "ADIWYMA",
+    "tupi_completo": "ADIWYMA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'vou embora'"
+  },
+  {
+    "portugues": "cortar",
+    "tupi": "ADJAIÁ",
+    "tupi_completo": "ADJAIÁ [BA] / DJAYA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'cortar'"
+  },
+  {
+    "portugues": "ando",
+    "tupi": "AGWATA",
+    "tupi_completo": "AGWATA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'ando'"
+  },
+  {
+    "portugues": "cesta / cesto",
+    "tupi": "ADJAKA",
+    "tupi_completo": "ADJAKA [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'cesta / cesto'"
+  },
+  {
+    "portugues": "pena / onde eu fui?",
+    "tupi": "AGWÉ",
+    "tupi_completo": "AGWÉ [PI] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pena / onde eu fui?'"
+  },
+  {
+    "portugues": "azedo",
+    "tupi": "ADJAPO",
+    "tupi_completo": "ADJAPO [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'azedo'"
+  },
+  {
+    "portugues": "dente",
+    "tupi": "Aĩ",
+    "tupi_completo": "Aĩ / RAĨ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'dente'"
+  },
+  {
+    "portugues": "fiz",
+    "tupi": "ADJAPOMÁ",
+    "tupi_completo": "ADJAPOMÁ [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'fiz'"
+  },
+  {
+    "portugues": "vivo",
+    "tupi": "AIKO",
+    "tupi_completo": "AIKO [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'vivo'"
+  },
+  {
+    "portugues": "já fiz",
+    "tupi": "ADJU",
+    "tupi_completo": "ADJU [BA] / ADJÚ [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'já fiz'"
+  },
+  {
+    "portugues": "eu sei",
+    "tupi": "AIKWAA",
+    "tupi_completo": "AIKWAA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'eu sei'"
+  },
+  {
+    "portugues": "vim",
+    "tupi": "AIPOTÁ",
+    "tupi_completo": "AIPOTÁ [PI] / AWÝ'Á [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'vim'"
+  },
+  {
+    "portugues": "gostar / quero / gosto",
+    "tupi": "AIYWÚ",
+    "tupi_completo": "AIYWÚ [PI] [PY] / AYWÚ [PI] [BA] / AYWII [PI] / AYWU / AYWY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'gostar / quero / gosto'"
+  },
+  {
+    "portugues": "falar",
+    "tupi": "ÃKÃ",
+    "tupi_completo": "ÃKÃ [PI] [PY] / KÃ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'falar'"
+  },
+  {
+    "portugues": "cabeça",
+    "tupi": "AKA'Ẽ",
+    "tupi_completo": "AKA'Ẽ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'cabeça'"
+  },
+  {
+    "portugues": "gralha",
+    "tupi": "AKARA",
+    "tupi_completo": "AKARA [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'gralha'"
+  },
+  {
+    "portugues": "peixe (de água doce)",
+    "tupi": "AKARU",
+    "tupi_completo": "AKARU [PI] [PY] / DJA'U [PI] / DJAÚ [PY] / KARU [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'peixe (de água doce)'"
+  },
+  {
+    "portugues": "comer",
+    "tupi": "AKARUMA",
+    "tupi_completo": "AKARUMA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'comer'"
+  },
+  {
+    "portugues": "já comi",
+    "tupi": "AKOIWA",
+    "tupi_completo": "AKOIWA / AÉWA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'já comi'"
+  },
+  {
+    "portugues": "aquilo / aquele",
+    "tupi": "AKU",
+    "tupi_completo": "AKU",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'aquilo / aquele'"
+  },
+  {
+    "portugues": "quente",
+    "tupi": "AKUTI",
+    "tupi_completo": "AKUTI",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'quente'"
+  },
+  {
+    "portugues": "cutia",
+    "tupi": "AKWEREWE",
+    "tupi_completo": "AKWEREWE",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'cutia'"
+  },
+  {
+    "portugues": "inteiro",
+    "tupi": "AKYDJE",
+    "tupi_completo": "AKYDJE / KYDJÉ [BA] / KYDJE [PI] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'inteiro'"
+  },
+  {
+    "portugues": "língua",
+    "tupi": "AMAẼ[PI]",
+    "tupi_completo": "AMAẼ[PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'língua'"
+  },
+  {
+    "portugues": "chego",
+    "tupi": "AMBERE",
+    "tupi_completo": "AMBERE [BA] / AMBERE'I",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'chego'"
+  },
+  {
+    "portugues": "lagartixa",
+    "tupi": "AMBOAE",
+    "tupi_completo": "AMBOAE [BA] / AMBOE [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'lagartixa'"
+  },
+  {
+    "portugues": "outro",
+    "tupi": "AMBOTA",
+    "tupi_completo": "AMBOTA [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'outro'"
+  },
+  {
+    "portugues": "pregar",
+    "tupi": "AMBOWERÁ",
+    "tupi_completo": "AMBOWERÁ [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pregar'"
+  },
+  {
+    "portugues": "dar brilho / lustrar",
+    "tupi": "AMÕE",
+    "tupi_completo": "AMÕE",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'dar brilho / lustrar'"
+  },
+  {
+    "portugues": "avô",
+    "tupi": "ANÃIRI",
+    "tupi_completo": "ANÃIRI [BA] / ANYIRY [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'avô'"
+  },
+  {
+    "portugues": "não",
+    "tupi": "ANGAPY YIRY",
+    "tupi_completo": "ANGAPY YIRY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'não'"
+  },
+  {
+    "portugues": "preocupar",
+    "tupi": "ANGUDJA",
+    "tupi_completo": "ANGUDJA [J] / ANGUDJÁ/ AGUDJÁ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'preocupar'"
+  },
+  {
+    "portugues": "rato",
+    "tupi": "ANGUE'WÉ",
+    "tupi_completo": "ANGUE'WÉ / ANGUE WE [PI] / AÉGUI[BA]/ A'EGWI",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'rato'"
+  },
+  {
+    "portugues": "depois",
+    "tupi": "ANHÃ",
+    "tupi_completo": "ANHÃ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'depois'"
+  },
+  {
+    "portugues": "diabo",
+    "tupi": "ANHÕ",
+    "tupi_completo": "ANHÕ [PI] [PY] / NHÕÍM [BA] / ANHÕÍM [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'diabo'"
+  },
+  {
+    "portugues": "só / somente",
+    "tupi": "ANIMBO'É",
+    "tupi_completo": "ANIMBO'É [PI] [PY] / NIMBO'E",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'só / somente'"
+  },
+  {
+    "portugues": "aprender",
+    "tupi": "ANYIRY",
+    "tupi_completo": "ANYIRY [PI] [PY]/ ANÃIRI [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'aprender'"
+  },
+  {
+    "portugues": "não",
+    "tupi": "APẼKŨ",
+    "tupi_completo": "APẼKŨ [BA] / PEKUM [BA] / NHAPẼKŨ [PY] / APĨKŨ [PI] / APEKŨ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'não'"
+  },
+  {
+    "portugues": "medo",
+    "tupi": "APITXA",
+    "tupi_completo": "APITXA [PI] [PY] / IRŨ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'medo'"
+  },
+  {
+    "portugues": "amigo / companheiro",
+    "tupi": "APY",
+    "tupi_completo": "APY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'amigo / companheiro'"
+  },
+  {
+    "portugues": "aqui",
+    "tupi": "APY GWÁ",
+    "tupi_completo": "APY GWÁ [PI] / AGUI [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'aqui'"
+  },
+  {
+    "portugues": "daqui",
+    "tupi": "APYKATSU",
+    "tupi_completo": "APYKATSU [PI] [PY] / PYKATSU [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'daqui'"
+  },
+  {
+    "portugues": "pombo",
+    "tupi": "APYRÉ/ 'PY",
+    "tupi_completo": "APYRÉ/ 'PY [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pombo'"
+  },
+  {
+    "portugues": "arroz",
+    "tupi": "ARAÁ",
+    "tupi_completo": "ARAÁ / GUERAÁ [BA] / GWERA'A",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'arroz'"
+  },
+  {
+    "portugues": "fim / final",
+    "tupi": "ARO'I",
+    "tupi_completo": "ARO'I / AROI",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'fim / final'"
+  },
+  {
+    "portugues": "trouxe / trazer",
+    "tupi": "ARÚ",
+    "tupi_completo": "ARÚ [PI][PY] / ERÚ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'trouxe / trazer'"
+  },
+  {
+    "portugues": "leva / levar",
+    "tupi": "ARUMÁ",
+    "tupi_completo": "ARUMÁ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'leva / levar'"
+  },
+  {
+    "portugues": "já trouxe",
+    "tupi": "ARUWIÁ",
+    "tupi_completo": "ARUWIÁ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'já trouxe'"
+  },
+  {
+    "portugues": "acredito",
+    "tupi": "ARAGWYDJE",
+    "tupi_completo": "ARAGWYDJE",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'acredito'"
+  },
+  {
+    "portugues": "ano",
+    "tupi": "ARAÍ",
+    "tupi_completo": "ARAÍ / ARAI",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'ano'"
+  },
+  {
+    "portugues": "tempo",
+    "tupi": "ARY",
+    "tupi_completo": "ARY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'tempo'"
+  },
+  {
+    "portugues": "nuvem",
+    "tupi": "ARÝ",
+    "tupi_completo": "ARÝ [PI] [PY] / KÕ'É [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'nuvem'"
+  },
+  {
+    "portugues": "dia",
+    "tupi": "ARYREI Pi]",
+    "tupi_completo": "ARYREI Pi] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'dia'"
+  },
+  {
+    "portugues": "céu",
+    "tupi": "ATÉ",
+    "tupi_completo": "ATÉ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'céu'"
+  },
+  {
+    "portugues": "demorar / demora",
+    "tupi": "ATI'Y",
+    "tupi_completo": "ATI'Y",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'demorar / demora'"
+  },
+  {
+    "portugues": "assim",
+    "tupi": "ATXÁ",
+    "tupi_completo": "ATXÁ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'assim'"
+  },
+  {
+    "portugues": "ombro",
+    "tupi": "AUPÍ",
+    "tupi_completo": "AUPÍ [PI] [PY] / ÉWY [BA] / AWÝ [PY] / PUÃ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'ombro'"
+  },
+  {
+    "portugues": "machada / machado",
+    "tupi": "AUPIMA",
+    "tupi_completo": "AUPIMA [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'machada / machado'"
+  },
+  {
+    "portugues": "levanta / levantar",
+    "tupi": "AWA",
+    "tupi_completo": "AWA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'levanta / levantar'"
+  },
+  {
+    "portugues": "já levantei",
+    "tupi": "AWAKWE'I",
+    "tupi_completo": "AWAKWE'I",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'já levantei'"
+  },
+  {
+    "portugues": "homem",
+    "tupi": "AWÃRA",
+    "tupi_completo": "AWÃRA [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'homem'"
+  },
+  {
+    "portugues": "meninos",
+    "tupi": "AWATI",
+    "tupi_completo": "AWATI",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'meninos'"
+  },
+  {
+    "portugues": "alguém",
+    "tupi": "AWATI PORORÓ",
+    "tupi_completo": "AWATI PORORÓ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'alguém'"
+  },
+  {
+    "portugues": "milho",
+    "tupi": "AWÉ PORÃ",
+    "tupi_completo": "AWÉ PORÃ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'milho'"
+  },
+  {
+    "portugues": "milho estourado (pipoca)",
+    "tupi": "AWEI",
+    "tupi_completo": "AWEI / AWIÍ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'milho estourado (pipoca)'"
+  },
+  {
+    "portugues": "que bom",
+    "tupi": "AWETÉ",
+    "tupi_completo": "AWETÉ [PI] [PY] /ENGUÁ [BA] /TENGWAETÉ [PI] / TENGWA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'que bom'"
+  },
+  {
+    "portugues": "também",
+    "tupi": "AWIÁ",
+    "tupi_completo": "AWIÁ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'também'"
+  },
+  {
+    "portugues": "verdade",
+    "tupi": "AWIÍ",
+    "tupi_completo": "AWIÍ / AWEI",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'verdade'"
+  },
+  {
+    "portugues": "sabiá",
+    "tupi": "AWINÓ",
+    "tupi_completo": "AWINÓ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'sabiá'"
+  },
+  {
+    "portugues": "também",
+    "tupi": "A'WY",
+    "tupi_completo": "A'WY [BA] [PY] / AGUÉ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'também'"
+  },
+  {
+    "portugues": "estragado",
+    "tupi": "AWÝ",
+    "tupi_completo": "AWÝ [PY] / PUÃ [BA] / AUPÍ [PI] [PY] / ÉWY [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'estragado'"
+  },
+  {
+    "portugues": "pêlo",
+    "tupi": "AWÝ'Á",
+    "tupi_completo": "AWÝ'Á [PY] / AIPOTÁ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pêlo'"
+  },
+  {
+    "portugues": "levanta / levantar",
+    "tupi": "AWY'AA",
+    "tupi_completo": "AWY'AA / WY'AA [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'levanta / levantar'"
+  },
+  {
+    "portugues": "gostar / quero / gosto",
+    "tupi": "AWÝMA",
+    "tupi_completo": "AWÝMA [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'gostar / quero / gosto'"
+  },
+  {
+    "portugues": "festa / acostumar [py]",
+    "tupi": "AỸ/KOÃÃ",
+    "tupi_completo": "AỸ/KOÃÃ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'festa / acostumar [py]'"
+  },
+  {
+    "portugues": "já levantei",
+    "tupi": "AYWÚ",
+    "tupi_completo": "AYWÚ [PI] [BA] / AYWII [PI] / AYWU/AYWY/AIYWÚ [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'já levantei'"
+  },
+  {
+    "portugues": "agora",
+    "tupi": "DJATSY-TATÁ",
+    "tupi_completo": "DJATSY-TATÁ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'agora'"
+  },
+  {
+    "portugues": "falar",
+    "tupi": "DJA'U",
+    "tupi_completo": "DJA'U [PI] / DJAÚ [PY] / KARU [PY] / AKARU [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'falar'"
+  },
+  {
+    "portugues": "estrela",
+    "tupi": "DJAKU",
+    "tupi_completo": "DJAKU [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'estrela'"
+  },
+  {
+    "portugues": "comer",
+    "tupi": "DJAKWARU",
+    "tupi_completo": "DJAKWARU",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'comer'"
+  },
+  {
+    "portugues": "jacu",
+    "tupi": "DJAA",
+    "tupi_completo": "DJAA / DJAÁ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'jacu'"
+  },
+  {
+    "portugues": "vamos fazer xixi [ba] / fazer xixi [pi]",
+    "tupi": "DJADJI",
+    "tupi_completo": "DJADJI / DJOAI'A",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'vamos fazer xixi [ba] / fazer xixi [pi]'"
+  },
+  {
+    "portugues": "vamos",
+    "tupi": "DJAMA'E",
+    "tupi_completo": "DJAMA'E / MA'Ẽ[PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'vamos'"
+  },
+  {
+    "portugues": "xale",
+    "tupi": "DJAE'Ó EMẼ/ DJURUEME",
+    "tupi_completo": "DJAE'Ó EMẼ/ DJURUEME [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'xale'"
+  },
+  {
+    "portugues": "vamos olhar",
+    "tupi": "DJAÉO",
+    "tupi_completo": "DJAÉO",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'vamos olhar'"
+  },
+  {
+    "portugues": "não chore",
+    "tupi": "DJAETXA",
+    "tupi_completo": "DJAETXA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'não chore'"
+  },
+  {
+    "portugues": "chegar",
+    "tupi": "DJAGWA",
+    "tupi_completo": "DJAGWA / DJAGWARETE / TUTY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'chegar'"
+  },
+  {
+    "portugues": "choro",
+    "tupi": "DJAGWATA",
+    "tupi_completo": "DJAGWATA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'choro'"
+  },
+  {
+    "portugues": "vamos ver",
+    "tupi": "DJAGWATIRI",
+    "tupi_completo": "DJAGWATIRI [BA] / DJAGWATIRICA [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'vamos ver'"
+  },
+  {
+    "portugues": "arrancar",
+    "tupi": "DJAPE'A",
+    "tupi_completo": "DJAPE'A",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'arrancar'"
+  },
+  {
+    "portugues": "onça",
+    "tupi": "DJAI",
+    "tupi_completo": "DJAI [PI] [PY] / KAÁ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'onça'"
+  },
+  {
+    "portugues": "andar / vamos andando [ba]",
+    "tupi": "DJAIKO-ATY",
+    "tupi_completo": "DJAIKO-ATY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'andar / vamos andando [ba]'"
+  },
+  {
+    "portugues": "jaguatirica",
+    "tupi": "DJAIPIRÓ",
+    "tupi_completo": "DJAIPIRÓ [PI] [PY] / DJAPIRÓ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'jaguatirica'"
+  },
+  {
+    "portugues": "lenha",
+    "tupi": "DJAPEPÓ",
+    "tupi_completo": "DJAPEPÓ / DJAPEPO / ODJA [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'lenha'"
+  },
+  {
+    "portugues": "onde vivemos",
+    "tupi": "DJAPÓ",
+    "tupi_completo": "DJAPÓ / DJAPO / ODJAPÓ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'onde vivemos'"
+  },
+  {
+    "portugues": "panela",
+    "tupi": "DJAPORAI",
+    "tupi_completo": "DJAPORAI",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'panela'"
+  },
+  {
+    "portugues": "fazer",
+    "tupi": "DJAPY",
+    "tupi_completo": "DJAPY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'fazer'"
+  },
+  {
+    "portugues": "dono dos pássaros",
+    "tupi": "DJARY",
+    "tupi_completo": "DJARY [PI] / GWYRÁ-DJA [PY] / GWYRÁ DJAIRY [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'dono dos pássaros'"
+  },
+  {
+    "portugues": "cantar / vamos cantar [ba]",
+    "tupi": "DJAIPYY",
+    "tupi_completo": "DJAIPYY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'cantar / vamos cantar [ba]'"
+  },
+  {
+    "portugues": "queimar",
+    "tupi": "DJAITXÁ",
+    "tupi_completo": "DJAITXÁ [BA] / DJAITXA [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'queimar'"
+  },
+  {
+    "portugues": "descascar",
+    "tupi": "DJARYI",
+    "tupi_completo": "DJARYI [PI][PY] / TXAÍ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'descascar'"
+  },
+  {
+    "portugues": "pegar / vamos pegar [ba]",
+    "tupi": "DJAKARÉ",
+    "tupi_completo": "DJAKARÉ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pegar / vamos pegar [ba]'"
+  },
+  {
+    "portugues": "avó",
+    "tupi": "DJAKARU",
+    "tupi_completo": "DJAKARU [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'avó'"
+  },
+  {
+    "portugues": "paca",
+    "tupi": "DJATÉWY",
+    "tupi_completo": "DJATÉWY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'paca'"
+  },
+  {
+    "portugues": "jacaré",
+    "tupi": "DJATSAÁ",
+    "tupi_completo": "DJATSAÁ [BA] / DJOYWATSA [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'jacaré'"
+  },
+  {
+    "portugues": "vamos comer",
+    "tupi": "DJATSY",
+    "tupi_completo": "DJATSY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'vamos comer'"
+  },
+  {
+    "portugues": "carrapato",
+    "tupi": "DJATSY-TATÁ",
+    "tupi_completo": "DJATSY-TATÁ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'carrapato'"
+  },
+  {
+    "portugues": "cruzar",
+    "tupi": "DJATY",
+    "tupi_completo": "DJATY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'cruzar'"
+  },
+  {
+    "portugues": "lua",
+    "tupi": "DJAU",
+    "tupi_completo": "DJAU / DJAÚ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'lua'"
+  },
+  {
+    "portugues": "estrela",
+    "tupi": "DJAURII",
+    "tupi_completo": "DJAURII [BA] / DJAYWUREI / DJAYWUSTE",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'estrela'"
+  },
+  {
+    "portugues": "plantar",
+    "tupi": "DJAWY'A",
+    "tupi_completo": "DJAWY'A",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'plantar'"
+  },
+  {
+    "portugues": "banho",
+    "tupi": "DJAYA",
+    "tupi_completo": "DJAYA / ADJAIÁ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'banho'"
+  },
+  {
+    "portugues": "mentira",
+    "tupi": "DJAYWUREI",
+    "tupi_completo": "DJAYWUREI / DJAYWUSTE / DJAURII [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'mentira'"
+  },
+  {
+    "portugues": "feliz",
+    "tupi": "DJEDJY",
+    "tupi_completo": "DJEDJY [Ba]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'feliz'"
+  },
+  {
+    "portugues": "cortar",
+    "tupi": "DJEGWARU",
+    "tupi_completo": "DJEGWARU",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'cortar'"
+  },
+  {
+    "portugues": "mentira",
+    "tupi": "DJEKWAKU",
+    "tupi_completo": "DJEKWAKU [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'mentira'"
+  },
+  {
+    "portugues": "palmito",
+    "tupi": "DJERE",
+    "tupi_completo": "DJERE",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'palmito'"
+  },
+  {
+    "portugues": "nojo",
+    "tupi": "DJEPE'A",
+    "tupi_completo": "DJEPE'A [PI] / ÕTSÉ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'nojo'"
+  },
+  {
+    "portugues": "apareceu",
+    "tupi": "DJEPE'E",
+    "tupi_completo": "DJEPE'E",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'apareceu'"
+  },
+  {
+    "portugues": "menstruada",
+    "tupi": "DJERO'Á",
+    "tupi_completo": "DJERO'Á [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'menstruada'"
+  },
+  {
+    "portugues": "dançar",
+    "tupi": "DJERÉ",
+    "tupi_completo": "DJERÉ [PI] [PY] / NIMBODJERÉ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'dançar'"
+  },
+  {
+    "portugues": "sair / saiu",
+    "tupi": "DJEROWIÁ",
+    "tupi_completo": "DJEROWIÁ / ODJIRUWIÁ [PY] / ORY [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'sair / saiu'"
+  },
+  {
+    "portugues": "rasgar",
+    "tupi": "DJETY",
+    "tupi_completo": "DJETY [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'rasgar'"
+  },
+  {
+    "portugues": "esquentar",
+    "tupi": "DJEWI PYAÚ",
+    "tupi_completo": "DJEWI PYAÚ [PI] / PYAÚ [BA] / PYHAÚ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'esquentar'"
+  },
+  {
+    "portugues": "igual",
+    "tupi": "DJEWY",
+    "tupi_completo": "DJEWY [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'igual'"
+  },
+  {
+    "portugues": "alegre / feliz / contente",
+    "tupi": "DJI DJAPYWEIRY",
+    "tupi_completo": "DJI DJAPYWEIRY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'alegre / feliz / contente'"
+  },
+  {
+    "portugues": "novo (a)",
+    "tupi": "DJIGUERO'Á",
+    "tupi_completo": "DJIGUERO'Á",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'novo (a)'"
+  },
+  {
+    "portugues": "ficar com os pés e mãos no chão ('de quatro')",
+    "tupi": "DJIGWARU",
+    "tupi_completo": "DJIGWARU / GWARU-GWARU [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'ficar com os pés e mãos no chão ('de quatro')'"
+  },
+  {
+    "portugues": "sem fim / infinito",
+    "tupi": "DJIKWAÁ",
+    "tupi_completo": "DJIKWAÁ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'sem fim / infinito'"
+  },
+  {
+    "portugues": "brigar",
+    "tupi": "DJIROKY",
+    "tupi_completo": "DJIROKY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'brigar'"
+  },
+  {
+    "portugues": "ansia de vômito",
+    "tupi": "DJIWIRÓ",
+    "tupi_completo": "DJIWIRÓ / EIWIRÓ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'ansia de vômito'"
+  },
+  {
+    "portugues": "apareceu",
+    "tupi": "DJOAI'A",
+    "tupi_completo": "DJOAI'A / DJADJI",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'apareceu'"
+  },
+  {
+    "portugues": "dançar",
+    "tupi": "DJOÃRI",
+    "tupi_completo": "DJOÃRI [PI] / RAMĨ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'dançar'"
+  },
+  {
+    "portugues": "rasgar",
+    "tupi": "DJODJAÍ",
+    "tupi_completo": "DJODJAÍ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'rasgar'"
+  },
+  {
+    "portugues": "xale",
+    "tupi": "DJODJAWI",
+    "tupi_completo": "DJODJAWI [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'xale'"
+  },
+  {
+    "portugues": "igual",
+    "tupi": "DJODJOI",
+    "tupi_completo": "DJODJOI [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'igual'"
+  },
+  {
+    "portugues": "engraçada",
+    "tupi": "DJODJUKÁ",
+    "tupi_completo": "DJODJUKÁ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'engraçada'"
+  },
+  {
+    "portugues": "por igual / igualdade",
+    "tupi": "DJOGWERÚ",
+    "tupi_completo": "DJOGWERÚ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'por igual / igualdade'"
+  },
+  {
+    "portugues": "abaixar / abaixou",
+    "tupi": "DJOI",
+    "tupi_completo": "DJOI [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'abaixar / abaixou'"
+  },
+  {
+    "portugues": "soluço",
+    "tupi": "DJOKÓ",
+    "tupi_completo": "DJOKÓ [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'soluço'"
+  },
+  {
+    "portugues": "um mata o outro",
+    "tupi": "DJOKWA",
+    "tupi_completo": "DJOKWA [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'um mata o outro'"
+  },
+  {
+    "portugues": "trazendo o outro",
+    "tupi": "DJOKWAÁ",
+    "tupi_completo": "DJOKWAÁ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'trazendo o outro'"
+  },
+  {
+    "portugues": "lavar",
+    "tupi": "DJOPYA",
+    "tupi_completo": "DJOPYA [PI][PY]/ DJYPYA [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'lavar'"
+  },
+  {
+    "portugues": "escorar",
+    "tupi": "DJOU",
+    "tupi_completo": "DJOU",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'escorar'"
+  },
+  {
+    "portugues": "amarrar",
+    "tupi": "DJOYWATSA",
+    "tupi_completo": "DJOYWATSA [PI] / DJATSAÁ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'amarrar'"
+  },
+  {
+    "portugues": "favor feito por alguém",
+    "tupi": "DJU",
+    "tupi_completo": "DJU [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'favor feito por alguém'"
+  },
+  {
+    "portugues": "polícia / prender [ba]",
+    "tupi": "DJU'I",
+    "tupi_completo": "DJU'I / DJUÍ [BA] / KURURU (sapo)",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'polícia / prender [ba]'"
+  },
+  {
+    "portugues": "achou [pi] / achar [py]",
+    "tupi": "DJUKÁ",
+    "tupi_completo": "DJUKÁ [BA] / DJUKA [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'achou [pi] / achar [py]'"
+  },
+  {
+    "portugues": "cruzar",
+    "tupi": "DJUKY",
+    "tupi_completo": "DJUKY [BA] / TSAÁ [PI][BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'cruzar'"
+  },
+  {
+    "portugues": "iluminado",
+    "tupi": "DJUPI",
+    "tupi_completo": "DJUPI [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'iluminado'"
+  },
+  {
+    "portugues": "perereca ou rã / sapo",
+    "tupi": "DJURU",
+    "tupi_completo": "DJURU",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'perereca ou rã / sapo'"
+  },
+  {
+    "portugues": "matar",
+    "tupi": "DJURUEME",
+    "tupi_completo": "DJURUEME [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'matar'"
+  },
+  {
+    "portugues": "sal",
+    "tupi": "DJURUEME",
+    "tupi_completo": "DJURUEME [BA] / DJAE'Ó EMẼ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'sal'"
+  },
+  {
+    "portugues": "subir",
+    "tupi": "DJURUNE/ DJURUNÉ",
+    "tupi_completo": "DJURUNE/ DJURUNÉ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'subir'"
+  },
+  {
+    "portugues": "boca",
+    "tupi": "DJYPYA",
+    "tupi_completo": "DJYPYA [BA] / DJOPYA [PI][PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'boca'"
+  },
+  {
+    "portugues": "voltar a vontade de comer",
+    "tupi": "DJYWÁ",
+    "tupi_completo": "DJYWÁ [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'voltar a vontade de comer'"
+  },
+  {
+    "portugues": "não chore",
+    "tupi": "DJYWÁ TANKÃ",
+    "tupi_completo": "DJYWÁ TANKÃ [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'não chore'"
+  },
+  {
+    "portugues": "mau hálito",
+    "tupi": "EWA",
+    "tupi_completo": "EWA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'mau hálito'"
+  },
+  {
+    "portugues": "polícia / prender [ba]",
+    "tupi": "Ẽ'Ã",
+    "tupi_completo": "Ẽ'Ã / Ã [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'polícia / prender [ba]'"
+  },
+  {
+    "portugues": "braço",
+    "tupi": "Ẽ'Ẽ[PY]",
+    "tupi_completo": "Ẽ'Ẽ[PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'braço'"
+  },
+  {
+    "portugues": "cotovelo",
+    "tupi": "EIRÁ",
+    "tupi_completo": "EIRÁ [BA] [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'cotovelo'"
+  },
+  {
+    "portugues": "caça",
+    "tupi": "E'RU",
+    "tupi_completo": "E'RU [PI][BA] ERU [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'caça'"
+  },
+  {
+    "portugues": "sombra",
+    "tupi": "EIRÚ",
+    "tupi_completo": "EIRÚ [BA] [PY] / EÍRU [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'sombra'"
+  },
+  {
+    "portugues": "bala/ doce",
+    "tupi": "EITSY",
+    "tupi_completo": "EITSY [BA] / EI- TXY [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'bala/ doce'"
+  },
+  {
+    "portugues": "papa-mel (bicho que vive de mel)",
+    "tupi": "EITUWY",
+    "tupi_completo": "EITUWY [BA] / EITYWY [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'papa-mel (bicho que vive de mel)'"
+  },
+  {
+    "portugues": "trazer / traz / buscar",
+    "tupi": "EIWA",
+    "tupi_completo": "EIWA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'trazer / traz / buscar'"
+  },
+  {
+    "portugues": "abelha / pai do mel [ba]",
+    "tupi": "EIWIRÓ",
+    "tupi_completo": "EIWIRÓ [PI] / DJIWIRÓ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'abelha / pai do mel [ba]'"
+  },
+  {
+    "portugues": "abelha-mãe / mãe do mel [ba]",
+    "tupi": "EKA",
+    "tupi_completo": "EKA [PY] / DJAEKÁ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'abelha-mãe / mãe do mel [ba]'"
+  },
+  {
+    "portugues": "abelha",
+    "tupi": "EKAPÁ",
+    "tupi_completo": "EKAPÁ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'abelha'"
+  },
+  {
+    "portugues": "eles",
+    "tupi": "EKARUMA",
+    "tupi_completo": "EKARUMA [PY] / REKARUMA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'eles'"
+  },
+  {
+    "portugues": "rasgar",
+    "tupi": "EMA'Ẽ[PI]",
+    "tupi_completo": "EMA'Ẽ[PI] / MÃ'E [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'rasgar'"
+  },
+  {
+    "portugues": "procurar",
+    "tupi": "EMAẼ/ A'Ẽ[BA]",
+    "tupi_completo": "EMAẼ/ A'Ẽ[BA] / MAẼ/ DJAMAE [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'procurar'"
+  },
+  {
+    "portugues": "cacem todos",
+    "tupi": "EMBARAETÉ",
+    "tupi_completo": "EMBARAETÉ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'cacem todos'"
+  },
+  {
+    "portugues": "já comeu",
+    "tupi": "EMBEPIRÉ",
+    "tupi_completo": "EMBEPIRÉ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'já comeu'"
+  },
+  {
+    "portugues": "olhar",
+    "tupi": "EMBEY TA",
+    "tupi_completo": "EMBEY TA [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'olhar'"
+  },
+  {
+    "portugues": "chegar",
+    "tupi": "EMBYRÉ",
+    "tupi_completo": "EMBYRÉ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'chegar'"
+  },
+  {
+    "portugues": "poder / ficar forte [ba]",
+    "tupi": "EMEẼ[PY]",
+    "tupi_completo": "EMEẼ[PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'poder / ficar forte [ba]'"
+  },
+  {
+    "portugues": "beiço / lábios",
+    "tupi": "EMÕ",
+    "tupi_completo": "EMÕ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'beiço / lábios'"
+  },
+  {
+    "portugues": "escute",
+    "tupi": "EMOENDÝ",
+    "tupi_completo": "EMOENDÝ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'escute'"
+  },
+  {
+    "portugues": "queixo",
+    "tupi": "EMOĨ",
+    "tupi_completo": "EMOĨ [PY] / MOIN",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'queixo'"
+  },
+  {
+    "portugues": "resto / sobra",
+    "tupi": "EMOĨ PORÃ",
+    "tupi_completo": "EMOĨ PORÃ / MOIPORÃ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'resto / sobra'"
+  },
+  {
+    "portugues": "dar",
+    "tupi": "ENDÁ",
+    "tupi_completo": "ENDÁ / ÓY / RENDÁ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'dar'"
+  },
+  {
+    "portugues": "coceira",
+    "tupi": "ENDU",
+    "tupi_completo": "ENDU / EDU [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'coceira'"
+  },
+  {
+    "portugues": "acender",
+    "tupi": "ENHEITSYRŨ",
+    "tupi_completo": "ENHEITSYRŨ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'acender'"
+  },
+  {
+    "portugues": "colocar",
+    "tupi": "ENHOĨ",
+    "tupi_completo": "ENHOĨ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'colocar'"
+  },
+  {
+    "portugues": "guardar bem",
+    "tupi": "ENINÓ",
+    "tupi_completo": "ENINÓ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'guardar bem'"
+  },
+  {
+    "portugues": "casa / oca",
+    "tupi": "ENOẼ",
+    "tupi_completo": "ENOẼ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'casa / oca'"
+  },
+  {
+    "portugues": "escute",
+    "tupi": "EPÝ",
+    "tupi_completo": "EPÝ [PI] / M'BOWY [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'escute'"
+  },
+  {
+    "portugues": "em fila",
+    "tupi": "ERAÁ",
+    "tupi_completo": "ERAÁ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'em fila'"
+  },
+  {
+    "portugues": "nasceu",
+    "tupi": "ERU",
+    "tupi_completo": "ERU [PY] /E'RU [PI][BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'nasceu'"
+  },
+  {
+    "portugues": "deite-se",
+    "tupi": "ERÚ",
+    "tupi_completo": "ERÚ [BA] / ARÚ [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'deite-se'"
+  },
+  {
+    "portugues": "tirar",
+    "tupi": "ERU TCHEWY",
+    "tupi_completo": "ERU TCHEWY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'tirar'"
+  },
+  {
+    "portugues": "levante logo",
+    "tupi": "ERY",
+    "tupi_completo": "ERY / ERÝ [PY] / RERY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'levante logo'"
+  },
+  {
+    "portugues": "preço / quanto [ba]",
+    "tupi": "ETSA",
+    "tupi_completo": "ETSA [PI] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'preço / quanto [ba]'"
+  },
+  {
+    "portugues": "levar / leve",
+    "tupi": "ẼTŨ",
+    "tupi_completo": "ẼTŨ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'levar / leve'"
+  },
+  {
+    "portugues": "trazer / traz / buscar",
+    "tupi": "ETXÁ",
+    "tupi_completo": "ETXÁ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'trazer / traz / buscar'"
+  },
+  {
+    "portugues": "trouxe / trazer",
+    "tupi": "ETXAUKÁ",
+    "tupi_completo": "ETXAUKÁ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'trouxe / trazer'"
+  },
+  {
+    "portugues": "traz para mim",
+    "tupi": "EUPI KATU",
+    "tupi_completo": "EUPI KATU [PY] / EPUÃ KATU [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'traz para mim'"
+  },
+  {
+    "portugues": "nome",
+    "tupi": "EWA'É",
+    "tupi_completo": "EWA'É [PI] / EWAÉ [PY] / 'EWA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'nome'"
+  },
+  {
+    "portugues": "olho",
+    "tupi": "EWI",
+    "tupi_completo": "EWI [PI] / ÉWI [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'olho'"
+  },
+  {
+    "portugues": "cheirar",
+    "tupi": "ÉWY",
+    "tupi_completo": "ÉWY [BA] / AWÝ [PY] / PUÃ [BA] / AUPÍ [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'cheirar'"
+  },
+  {
+    "portugues": "veja",
+    "tupi": "GWA'A",
+    "tupi_completo": "GWA'A / GWAKA / GWÁA [PI][BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'veja'"
+  },
+  {
+    "portugues": "mostrar/ mostra",
+    "tupi": "GWA'Y",
+    "tupi_completo": "GWA'Y [PY] / RAY [PI] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'mostrar/ mostra'"
+  },
+  {
+    "portugues": "levante logo",
+    "tupi": "GWAIPEÍ",
+    "tupi_completo": "GWAIPEÍ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'levante logo'"
+  },
+  {
+    "portugues": "caça (de animais)",
+    "tupi": "GWAIRAKÁ",
+    "tupi_completo": "GWAIRAKÁ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'caça (de animais)'"
+  },
+  {
+    "portugues": "nádegas / orifício",
+    "tupi": "GWAPY",
+    "tupi_completo": "GWAPY [BA] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'nádegas / orifício'"
+  },
+  {
+    "portugues": "levanta / levantar",
+    "tupi": "GWARÁ[PY]",
+    "tupi_completo": "GWARÁ[PY] /AGWARA [PI][PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'levanta / levantar'"
+  },
+  {
+    "portugues": "arara",
+    "tupi": "GWARÁ'Í",
+    "tupi_completo": "GWARÁ'Í [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'arara'"
+  },
+  {
+    "portugues": "filho",
+    "tupi": "GWARU-GWARU",
+    "tupi_completo": "GWARU-GWARU [PY] / DJIGWARU",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'filho'"
+  },
+  {
+    "portugues": "caxinguelê",
+    "tupi": "GWARY",
+    "tupi_completo": "GWARY [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'caxinguelê'"
+  },
+  {
+    "portugues": "lontra",
+    "tupi": "GWATSU",
+    "tupi_completo": "GWATSU / TUWITXA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'lontra'"
+  },
+  {
+    "portugues": "senta",
+    "tupi": "GWATSÚ RAMĨ",
+    "tupi_completo": "GWATSÚ RAMĨ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'senta'"
+  },
+  {
+    "portugues": "lobo",
+    "tupi": "GWEDJY",
+    "tupi_completo": "GWEDJY [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'lobo'"
+  },
+  {
+    "portugues": "filhote de lobo",
+    "tupi": "GWEDJYMA",
+    "tupi_completo": "GWEDJYMA [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'filhote de lobo'"
+  },
+  {
+    "portugues": "ânsia de vômito",
+    "tupi": "GWEDJY-PÁ",
+    "tupi_completo": "GWEDJY-PÁ [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'ânsia de vômito'"
+  },
+  {
+    "portugues": "lobo / leão",
+    "tupi": "GWEDJY-PAMA",
+    "tupi_completo": "GWEDJY-PAMA [PI][PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'lobo / leão'"
+  },
+  {
+    "portugues": "grande",
+    "tupi": "GWEĨBẼ[PY]",
+    "tupi_completo": "GWEĨBẼ[PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'grande'"
+  },
+  {
+    "portugues": "cabrito",
+    "tupi": "GWEROWÁ",
+    "tupi_completo": "GWEROWÁ [PI][PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'cabrito'"
+  },
+  {
+    "portugues": "descer",
+    "tupi": "GWEROWAMÁ",
+    "tupi_completo": "GWEROWAMÁ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'descer'"
+  },
+  {
+    "portugues": "desceu / desceram",
+    "tupi": "GWEROWAPA",
+    "tupi_completo": "GWEROWAPA [PY] / GWEROWA-PÁ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'desceu / desceram'"
+  },
+  {
+    "portugues": "descer tudo",
+    "tupi": "GWERÚ",
+    "tupi_completo": "GWERÚ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'descer tudo'"
+  },
+  {
+    "portugues": "desceram todos",
+    "tupi": "GWERUMA/ OGUÉRU",
+    "tupi_completo": "GWERUMA/ OGUÉRU [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'desceram todos'"
+  },
+  {
+    "portugues": "fibra para artesanato / tipo de cipó [ba]",
+    "tupi": "GWERU-PÁ[PY]",
+    "tupi_completo": "GWERU-PÁ[PY] / GWERUPAMA [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'fibra para artesanato / tipo de cipó [ba]'"
+  },
+  {
+    "portugues": "passarinho",
+    "tupi": "GWEYWÉ",
+    "tupi_completo": "GWEYWÉ [PY]/KWE WÉ[PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'passarinho'"
+  },
+  {
+    "portugues": "algo da barriga",
+    "tupi": "GWYRÁ",
+    "tupi_completo": "GWYRÁ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'algo da barriga'"
+  },
+  {
+    "portugues": "faz tempo",
+    "tupi": "GWYRÁ DJAIRY",
+    "tupi_completo": "GWYRÁ DJAIRY [BA] / GWYRÁ-DJA [PY] /DJARY [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'faz tempo'"
+  },
+  {
+    "portugues": "pássaro",
+    "tupi": "GWYRA'I[PY]",
+    "tupi_completo": "GWYRA'I[PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pássaro'"
+  },
+  {
+    "portugues": "dono dos pássaros",
+    "tupi": "GWYRA-AYWU",
+    "tupi_completo": "GWYRA-AYWU [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'dono dos pássaros'"
+  },
+  {
+    "portugues": "passarinho",
+    "tupi": "GWYRADJÚ",
+    "tupi_completo": "GWYRADJÚ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'passarinho'"
+  },
+  {
+    "portugues": "papagaio/pássaroquefala [ba]",
+    "tupi": "GWYRAPA",
+    "tupi_completo": "GWYRAPA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'papagaio/pássaroquefala [ba]'"
+  },
+  {
+    "portugues": "bem-te-vi",
+    "tupi": "GWYRA-RAGWÉ",
+    "tupi_completo": "GWYRA-RAGWÉ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'bem-te-vi'"
+  },
+  {
+    "portugues": "arco da flecha",
+    "tupi": "GWYRÁŨ",
+    "tupi_completo": "GWYRÁŨ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'arco da flecha'"
+  },
+  {
+    "portugues": "pena de pássaro",
+    "tupi": "IDJARY",
+    "tupi_completo": "IDJARY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pena de pássaro'"
+  },
+  {
+    "portugues": "pássaro preto",
+    "tupi": "IDJEYI",
+    "tupi_completo": "IDJEYI",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pássaro preto'"
+  },
+  {
+    "portugues": "emprestar",
+    "tupi": "IDJÚ",
+    "tupi_completo": "IDJÚ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'emprestar'"
+  },
+  {
+    "portugues": "dono",
+    "tupi": "IDJYPY",
+    "tupi_completo": "IDJYPY [PI]/ AWAYPY [PI] / YPY [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'dono'"
+  },
+  {
+    "portugues": "amortecido",
+    "tupi": "IGWÝ",
+    "tupi_completo": "IGWÝ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'amortecido'"
+  },
+  {
+    "portugues": "amarelo",
+    "tupi": "IKANGWE",
+    "tupi_completo": "IKANGWE / KANGWÉ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'amarelo'"
+  },
+  {
+    "portugues": "começo / começar / iniciar",
+    "tupi": "IKWA",
+    "tupi_completo": "IKWA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'começo / começar / iniciar'"
+  },
+  {
+    "portugues": "embaixo",
+    "tupi": "IKỸWY",
+    "tupi_completo": "IKỸWY [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'embaixo'"
+  },
+  {
+    "portugues": "esqueleto",
+    "tupi": "IMÃ",
+    "tupi_completo": "IMÃ [PI] [PY] / IMA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'esqueleto'"
+  },
+  {
+    "portugues": "furo / buraco",
+    "tupi": "IMAMBU/INAMBÚ/ INAMBU",
+    "tupi_completo": "IMAMBU/INAMBÚ/ INAMBU [PI] /NAMBU [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'furo / buraco'"
+  },
+  {
+    "portugues": "piolho",
+    "tupi": "IMONDÁ",
+    "tupi_completo": "IMONDÁ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'piolho'"
+  },
+  {
+    "portugues": "torto",
+    "tupi": "INẼ[PY]",
+    "tupi_completo": "INẼ[PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'torto'"
+  },
+  {
+    "portugues": "inhambu / nambu",
+    "tupi": "INHAME",
+    "tupi_completo": "INHAME [BA] / TADJÁ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'inhambu / nambu'"
+  },
+  {
+    "portugues": "roubar / roubou",
+    "tupi": "INHỸ[PI]",
+    "tupi_completo": "INHỸ[PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'roubar / roubou'"
+  },
+  {
+    "portugues": "fedido",
+    "tupi": "INỸ",
+    "tupi_completo": "INỸ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'fedido'"
+  },
+  {
+    "portugues": "inhame",
+    "tupi": "IPIRU",
+    "tupi_completo": "IPIRU",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'inhame'"
+  },
+  {
+    "portugues": "encolheu",
+    "tupi": "IPIRU'Á",
+    "tupi_completo": "IPIRU'Á [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'encolheu'"
+  },
+  {
+    "portugues": "ter / tem",
+    "tupi": "IPORU",
+    "tupi_completo": "IPORU / OIPORU [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'ter / tem'"
+  },
+  {
+    "portugues": "secar",
+    "tupi": "IPOYI",
+    "tupi_completo": "IPOYI [PI] / POI [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'secar'"
+  },
+  {
+    "portugues": "bolha",
+    "tupi": "IPURUÁ",
+    "tupi_completo": "IPURUÁ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'bolha'"
+  },
+  {
+    "portugues": "pesado",
+    "tupi": "IPYY",
+    "tupi_completo": "IPYY [BA] / PYY [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pesado'"
+  },
+  {
+    "portugues": "gravidez",
+    "tupi": "IRAITY",
+    "tupi_completo": "IRAITY [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'gravidez'"
+  },
+  {
+    "portugues": "pegar",
+    "tupi": "IRO",
+    "tupi_completo": "IRO [PI]/ IROWA [BA] / IRÚ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pegar'"
+  },
+  {
+    "portugues": "cera de mel",
+    "tupi": "IRÓI",
+    "tupi_completo": "IRÓI [PI][PY] / IRÓWA [BA] / MBA'EŨ [PI][PY]/ MBAÉRÓ [BA] / MBAÉRÓ [BA] / IRÓWA [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'cera de mel'"
+  },
+  {
+    "portugues": "amargo",
+    "tupi": "IROWA",
+    "tupi_completo": "IROWA [BA] / IRO [PI]/ IRÚ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'amargo'"
+  },
+  {
+    "portugues": "café",
+    "tupi": "IRŨ",
+    "tupi_completo": "IRŨ / APITXA [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'café'"
+  },
+  {
+    "portugues": "amargo",
+    "tupi": "IRUNDÝ",
+    "tupi_completo": "IRUNDÝ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'amargo'"
+  },
+  {
+    "portugues": "amigo / companheiro",
+    "tupi": "IRUNDY NONDE DJERE",
+    "tupi_completo": "IRUNDY NONDE DJERE",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'amigo / companheiro'"
+  },
+  {
+    "portugues": "quatro",
+    "tupi": "ITA",
+    "tupi_completo": "ITA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'quatro'"
+  },
+  {
+    "portugues": "quarenta",
+    "tupi": "ITA PORÃ",
+    "tupi_completo": "ITA PORÃ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'quarenta'"
+  },
+  {
+    "portugues": "pedra",
+    "tupi": "ITAPEWA",
+    "tupi_completo": "ITAPEWA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pedra'"
+  },
+  {
+    "portugues": "pedra bonita",
+    "tupi": "ITATY",
+    "tupi_completo": "ITATY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pedra bonita'"
+  },
+  {
+    "portugues": "pedra chata",
+    "tupi": "ITATY-PY",
+    "tupi_completo": "ITATY-PY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pedra chata'"
+  },
+  {
+    "portugues": "pedreira",
+    "tupi": "ITAWERÁ",
+    "tupi_completo": "ITAWERÁ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pedreira'"
+  },
+  {
+    "portugues": "junto com as pedras",
+    "tupi": "ITXÓ",
+    "tupi_completo": "ITXÓ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'junto com as pedras'"
+  },
+  {
+    "portugues": "brilho da pedra",
+    "tupi": "IWYTU",
+    "tupi_completo": "IWYTU",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'brilho da pedra'"
+  },
+  {
+    "portugues": "coró (bicho que vive no meio do coqueiro)",
+    "tupi": "IWYTY",
+    "tupi_completo": "IWYTY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'coró (bicho que vive no meio do coqueiro)'"
+  },
+  {
+    "portugues": "vento",
+    "tupi": "KÃ",
+    "tupi_completo": "KÃ [BA] /ÃKÃ [PI][PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'vento'"
+  },
+  {
+    "portugues": "morro / montanha",
+    "tupi": "KÃNÃ",
+    "tupi_completo": "KÃNÃ [PI] / KANÃ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'morro / montanha'"
+  },
+  {
+    "portugues": "cabeça",
+    "tupi": "KA'A",
+    "tupi_completo": "KA'A [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'cabeça'"
+  },
+  {
+    "portugues": "cana",
+    "tupi": "KA'AGWY",
+    "tupi_completo": "KA'AGWY [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'cana'"
+  },
+  {
+    "portugues": "osso",
+    "tupi": "KA'AGWY",
+    "tupi_completo": "KA'AGWY /RUTSÚ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'osso'"
+  },
+  {
+    "portugues": "erva",
+    "tupi": "KA'ARU",
+    "tupi_completo": "KA'ARU [PI] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'erva'"
+  },
+  {
+    "portugues": "mata / mato",
+    "tupi": "KA'I",
+    "tupi_completo": "KA'I",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'mata / mato'"
+  },
+  {
+    "portugues": "floresta / mata grande",
+    "tupi": "KAÁ",
+    "tupi_completo": "KAÁ [BA] / DJAI [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'floresta / mata grande'"
+  },
+  {
+    "portugues": "de tarde",
+    "tupi": "KÃDJARÓ",
+    "tupi_completo": "KÃDJARÓ [PY] / KOE DJARO [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'de tarde'"
+  },
+  {
+    "portugues": "macaco",
+    "tupi": "KAGWARÉ",
+    "tupi_completo": "KAGWARÉ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'macaco'"
+  },
+  {
+    "portugues": "mato",
+    "tupi": "KAMÃ",
+    "tupi_completo": "KAMÃ [PI] [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'mato'"
+  },
+  {
+    "portugues": "madrugada",
+    "tupi": "KAMBA",
+    "tupi_completo": "KAMBA [PI] / KAMBÁ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'madrugada'"
+  },
+  {
+    "portugues": "tamanduá",
+    "tupi": "KAMBY[PI]/ KYMYRY",
+    "tupi_completo": "KAMBY[PI]/ KYMYRY [PY] / KAMYRY [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'tamanduá'"
+  },
+  {
+    "portugues": "cama",
+    "tupi": "KAMBY RATA",
+    "tupi_completo": "KAMBY RATA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'cama'"
+  },
+  {
+    "portugues": "negro",
+    "tupi": "KAME'ÕGWA",
+    "tupi_completo": "KAME'ÕGWA [PI] / KANEÓGWA [BA] / KAMẼ'ÕGWA [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'negro'"
+  },
+  {
+    "portugues": "leite",
+    "tupi": "KAMITSA",
+    "tupi_completo": "KAMITSA / KAMITSÃ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'leite'"
+  },
+  {
+    "portugues": "queijo",
+    "tupi": "KAMỸ/ KÃMỸ[PI]",
+    "tupi_completo": "KAMỸ/ KÃMỸ[PI] / KYMÃ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'queijo'"
+  },
+  {
+    "portugues": "descansar",
+    "tupi": "KANOÃ",
+    "tupi_completo": "KANOÃ [PI][BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'descansar'"
+  },
+  {
+    "portugues": "camisa",
+    "tupi": "KAPII",
+    "tupi_completo": "KAPII [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'camisa'"
+  },
+  {
+    "portugues": "peito",
+    "tupi": "KAPIYWÁ",
+    "tupi_completo": "KAPIYWÁ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'peito'"
+  },
+  {
+    "portugues": "barco / canoa",
+    "tupi": "KARÁ",
+    "tupi_completo": "KARÁ [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'barco / canoa'"
+  },
+  {
+    "portugues": "hortelã",
+    "tupi": "KARÓ",
+    "tupi_completo": "KARÓ [PI] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'hortelã'"
+  },
+  {
+    "portugues": "capivara",
+    "tupi": "KARU",
+    "tupi_completo": "KARU [PY] / AKARU [PI] [PY] / DJA'U [PI] / DJAÚ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'capivara'"
+  },
+  {
+    "portugues": "cará",
+    "tupi": "KARUGWÁ",
+    "tupi_completo": "KARUGWÁ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'cará'"
+  },
+  {
+    "portugues": "copo / xícara",
+    "tupi": "KARUMBÉ",
+    "tupi_completo": "KARUMBÉ / KARUMBE [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'copo / xícara'"
+  },
+  {
+    "portugues": "comer",
+    "tupi": "KATUWE",
+    "tupi_completo": "KATUWE",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'comer'"
+  },
+  {
+    "portugues": "arco-íris",
+    "tupi": "KATXURU",
+    "tupi_completo": "KATXURU",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'arco-íris'"
+  },
+  {
+    "portugues": "cágado / tartaruga",
+    "tupi": "KAWARU",
+    "tupi_completo": "KAWARU [BA] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'cágado / tartaruga'"
+  },
+  {
+    "portugues": "principalmente",
+    "tupi": "KAWARU PARÁ",
+    "tupi_completo": "KAWARU PARÁ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'principalmente'"
+  },
+  {
+    "portugues": "cachorro",
+    "tupi": "KAWY",
+    "tupi_completo": "KAWY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'cachorro'"
+  },
+  {
+    "portugues": "cavalo",
+    "tupi": "KAWY",
+    "tupi_completo": "KAWY [PY] / EITYWY[PI]/ EITUWY [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'cavalo'"
+  },
+  {
+    "portugues": "zebra",
+    "tupi": "KÃY'RU",
+    "tupi_completo": "KÃY'RU",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'zebra'"
+  },
+  {
+    "portugues": "maribondo / vespa",
+    "tupi": "KIRIRI",
+    "tupi_completo": "KIRIRI [PI] / KIRIRIN [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'maribondo / vespa'"
+  },
+  {
+    "portugues": "abelha",
+    "tupi": "KO'APY",
+    "tupi_completo": "KO'APY [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'abelha'"
+  },
+  {
+    "portugues": "chapéu",
+    "tupi": "KO'AỸ",
+    "tupi_completo": "KO'AỸ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'chapéu'"
+  },
+  {
+    "portugues": "quieto / silêncio",
+    "tupi": "KÕ'É",
+    "tupi_completo": "KÕ'É [BA] / ARÝ [PI][PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'quieto / silêncio'"
+  },
+  {
+    "portugues": "aqui",
+    "tupi": "KO'ẼPORÃ",
+    "tupi_completo": "KO'ẼPORÃ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'aqui'"
+  },
+  {
+    "portugues": "hoje",
+    "tupi": "KO'EMBAMA",
+    "tupi_completo": "KO'EMBAMA [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'hoje'"
+  },
+  {
+    "portugues": "dia",
+    "tupi": "KOÃÃ",
+    "tupi_completo": "KOÃÃ [BA] / AỸ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'dia'"
+  },
+  {
+    "portugues": "bom dia (amanhecer bonito)",
+    "tupi": "KOE DJARO",
+    "tupi_completo": "KOE DJARO [PI]/ KÃDJARÓ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'bom dia (amanhecer bonito)'"
+  },
+  {
+    "portugues": "amanheceu",
+    "tupi": "KOẼYPY'I",
+    "tupi_completo": "KOẼYPY'I / KỸPY'I",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'amanheceu'"
+  },
+  {
+    "portugues": "agora",
+    "tupi": "KOKWẼ[PI]/ KOKWÉ",
+    "tupi_completo": "KOKWẼ[PI]/ KOKWÉ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'agora'"
+  },
+  {
+    "portugues": "madrugada",
+    "tupi": "KOMANDÁ",
+    "tupi_completo": "KOMANDÁ [PI] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'madrugada'"
+  },
+  {
+    "portugues": "de manhãzinha",
+    "tupi": "KONOMĨ",
+    "tupi_completo": "KONOMĨ / KUNUMI [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'de manhãzinha'"
+  },
+  {
+    "portugues": "quati",
+    "tupi": "KORANTSU",
+    "tupi_completo": "KORANTSU [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'quati'"
+  },
+  {
+    "portugues": "livro / caderno",
+    "tupi": "KORÉ",
+    "tupi_completo": "KORÉ [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'livro / caderno'"
+  },
+  {
+    "portugues": "rapaz",
+    "tupi": "KORORO",
+    "tupi_completo": "KORORO [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'rapaz'"
+  },
+  {
+    "portugues": "coração",
+    "tupi": "KÓRUPI",
+    "tupi_completo": "KÓRUPI [PY] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'coração'"
+  },
+  {
+    "portugues": "casaco / blusa / paletó",
+    "tupi": "KOWA",
+    "tupi_completo": "KOWA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'casaco / blusa / paletó'"
+  },
+  {
+    "portugues": "roncar",
+    "tupi": "KOY",
+    "tupi_completo": "KOY [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'roncar'"
+  },
+  {
+    "portugues": "por aqui",
+    "tupi": "KUI'Ĩ",
+    "tupi_completo": "KUI'Ĩ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'por aqui'"
+  },
+  {
+    "portugues": "este / esta / esse",
+    "tupi": "KUNHÃ",
+    "tupi_completo": "KUNHÃ [PI] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'este / esta / esse'"
+  },
+  {
+    "portugues": "roça",
+    "tupi": "KUNHATAĨ",
+    "tupi_completo": "KUNHATAĨ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'roça'"
+  },
+  {
+    "portugues": "ouriço",
+    "tupi": "KUNUMI",
+    "tupi_completo": "KUNUMI [PI] / ONOMĨ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'ouriço'"
+  },
+  {
+    "portugues": "mulher",
+    "tupi": "KURURU",
+    "tupi_completo": "KURURU [PI] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'mulher'"
+  },
+  {
+    "portugues": "moça",
+    "tupi": "KURUTSU",
+    "tupi_completo": "KURUTSU [PI] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'moça'"
+  },
+  {
+    "portugues": "rapaz",
+    "tupi": "KUTXA",
+    "tupi_completo": "KUTXA [PI] / KUTXÁ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'rapaz'"
+  },
+  {
+    "portugues": "sapo",
+    "tupi": "KWÃ",
+    "tupi_completo": "KWÃ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'sapo'"
+  },
+  {
+    "portugues": "cruz",
+    "tupi": "KWARAY",
+    "tupi_completo": "KWARAY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'cruz'"
+  },
+  {
+    "portugues": "colher",
+    "tupi": "KWARU",
+    "tupi_completo": "KWARU [PI] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'colher'"
+  },
+  {
+    "portugues": "dedo",
+    "tupi": "KWATI",
+    "tupi_completo": "KWATI [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'dedo'"
+  },
+  {
+    "portugues": "sol",
+    "tupi": "KWATĨA",
+    "tupi_completo": "KWATĨA [PI]/ KWATIA [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'sol'"
+  },
+  {
+    "portugues": "urinar",
+    "tupi": "KWE WÉ",
+    "tupi_completo": "KWE WÉ [PI] / GWEYWÉ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'urinar'"
+  },
+  {
+    "portugues": "capoeira",
+    "tupi": "KWEÉ",
+    "tupi_completo": "KWEÉ [PY] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'capoeira'"
+  },
+  {
+    "portugues": "quati",
+    "tupi": "KY'A",
+    "tupi_completo": "KY'A [PI] / KY'Á [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'quati'"
+  },
+  {
+    "portugues": "feijão",
+    "tupi": "KY'KYI",
+    "tupi_completo": "KY'KYI / KYKYI [PI] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'feijão'"
+  },
+  {
+    "portugues": "faz tempo",
+    "tupi": "KYDJA",
+    "tupi_completo": "KYDJA [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'faz tempo'"
+  },
+  {
+    "portugues": "ontem",
+    "tupi": "KYDJÉ",
+    "tupi_completo": "KYDJÉ [BA] / KYDJE [PI] [BA] / AKYDJE",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'ontem'"
+  },
+  {
+    "portugues": "sujo",
+    "tupi": "KYDJU",
+    "tupi_completo": "KYDJU [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'sujo'"
+  },
+  {
+    "portugues": "rede",
+    "tupi": "KYKYI",
+    "tupi_completo": "KYKYI [PI] [BA] / KY'KYI",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'rede'"
+  },
+  {
+    "portugues": "rato grande",
+    "tupi": "KYMÃ",
+    "tupi_completo": "KYMÃ [BA] / KAMỸ/ KÃMỸ[PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'rato grande'"
+  },
+  {
+    "portugues": "medo",
+    "tupi": "KYMYRY",
+    "tupi_completo": "KYMYRY [PY] / KAMYRY [PI] / KAMBY [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'medo'"
+  },
+  {
+    "portugues": "grilo / traça",
+    "tupi": "KỸPY'I",
+    "tupi_completo": "KỸPY'I / KOẼYPY'I",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'grilo / traça'"
+  },
+  {
+    "portugues": "tico-tico",
+    "tupi": "KYRÁ",
+    "tupi_completo": "KYRÁ [BA] [PY] / KYRA [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'tico-tico'"
+  },
+  {
+    "portugues": "besouro",
+    "tupi": "KYTÃ",
+    "tupi_completo": "KYTÃ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'besouro'"
+  },
+  {
+    "portugues": "peito",
+    "tupi": "KYTSÁPÁ",
+    "tupi_completo": "KYTSÁPÁ [PY]/ KYTSEAPÁ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'peito'"
+  },
+  {
+    "portugues": "leite",
+    "tupi": "KYTSÉ",
+    "tupi_completo": "KYTSÉ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'leite'"
+  },
+  {
+    "portugues": "de manhãzinha",
+    "tupi": "KYTSÉAPÁ",
+    "tupi_completo": "KYTSÉAPÁ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'de manhãzinha'"
+  },
+  {
+    "portugues": "gordura / gordo",
+    "tupi": "KYTSEAPÁ",
+    "tupi_completo": "KYTSEAPÁ / KYTSÁPÁ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'gordura / gordo'"
+  },
+  {
+    "portugues": "nó / caroço",
+    "tupi": "KYTSÉGUATSÚ",
+    "tupi_completo": "KYTSÉGUATSÚ / KYTSÉPÉ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'nó / caroço'"
+  },
+  {
+    "portugues": "foice",
+    "tupi": "KYWY",
+    "tupi_completo": "KYWY [PI] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'foice'"
+  },
+  {
+    "portugues": "faca",
+    "tupi": "MA'Ẽ[PI]",
+    "tupi_completo": "MA'Ẽ[PI] / DJAMA'E",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'faca'"
+  },
+  {
+    "portugues": "roçadeira",
+    "tupi": "MANIÃ",
+    "tupi_completo": "MANIÃ [PY] / ÃRÕ / ABERAÉ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'roçadeira'"
+  },
+  {
+    "portugues": "foice",
+    "tupi": "MANKOTY",
+    "tupi_completo": "MANKOTY [PI]/ MAKÓ [BA] / MAMÕ [PY] /",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'foice'"
+  },
+  {
+    "portugues": "facão",
+    "tupi": "MANÕ",
+    "tupi_completo": "MANÕ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'facão'"
+  },
+  {
+    "portugues": "irmão",
+    "tupi": "MANTĨRÓ",
+    "tupi_completo": "MANTĨRÓ [BA] / MBOWERÁ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'irmão'"
+  },
+  {
+    "portugues": "vamos olhar",
+    "tupi": "MAÃ",
+    "tupi_completo": "MAÃ [BA] / MAWÃ [PI] / WAWÃ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'vamos olhar'"
+  },
+  {
+    "portugues": "esperar",
+    "tupi": "MAẼ/ DJAMAE",
+    "tupi_completo": "MAẼ/ DJAMAE [PI] / EMAẼ/ MA'Ẽ[BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'esperar'"
+  },
+  {
+    "portugues": "onde / para onde",
+    "tupi": "MA'E RÃ?",
+    "tupi_completo": "MA'E RÃ?",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'onde / para onde'"
+  },
+  {
+    "portugues": "morrer",
+    "tupi": "MÃIN-NÓ",
+    "tupi_completo": "MÃIN-NÓ [BA] / MAINOĨ / MAINÕĨ [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'morrer'"
+  },
+  {
+    "portugues": "lustrar",
+    "tupi": "MAKÓ",
+    "tupi_completo": "MAKÓ [BA] / MAMÕ [PY] / MANKOTY [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'lustrar'"
+  },
+  {
+    "portugues": "quem",
+    "tupi": "MAWÃ",
+    "tupi_completo": "MAWÃ [PI]/ WAWÃ [PI]/ MAÃ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'quem'"
+  },
+  {
+    "portugues": "chegar",
+    "tupi": "MAMÕ GWIRÉDJU?[BA]",
+    "tupi_completo": "MAMÕ GWIRÉDJU?[BA] / MAMONGWI",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'chegar'"
+  },
+  {
+    "portugues": "por quê?",
+    "tupi": "MANDÍ",
+    "tupi_completo": "MANDÍ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'por quê?'"
+  },
+  {
+    "portugues": "quem",
+    "tupi": "MANDI´O",
+    "tupi_completo": "MANDI´O / MANDIO / MANDI'O DJÚ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'quem'"
+  },
+  {
+    "portugues": "como está?",
+    "tupi": "MANDU'Á",
+    "tupi_completo": "MANDU'Á [PI] / MANDUA [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'como está?'"
+  },
+  {
+    "portugues": "chegar",
+    "tupi": "MARÃE REKÓ",
+    "tupi_completo": "MARÃE REKÓ [BA] / MARAĨ REIKÓ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'chegar'"
+  },
+  {
+    "portugues": "beija-flor",
+    "tupi": "MARAIGWÁ",
+    "tupi_completo": "MARAIGWÁ / MARINGWÁ [BA] / MAUÁ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'beija-flor'"
+  },
+  {
+    "portugues": "onde / para onde",
+    "tupi": "MAREĨ",
+    "tupi_completo": "MAREĨ [PI] / MARŨ [BA] / MARU[PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'onde / para onde'"
+  },
+  {
+    "portugues": "como",
+    "tupi": "MENDÁ",
+    "tupi_completo": "MENDÁ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'como'"
+  },
+  {
+    "portugues": "qual",
+    "tupi": "MINANGÁ",
+    "tupi_completo": "MINANGÁ / NAMBITSÃ [PI] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'qual'"
+  },
+  {
+    "portugues": "quando",
+    "tupi": "MIRĨM",
+    "tupi_completo": "MIRĨM [PY] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'quando'"
+  },
+  {
+    "portugues": "de onde",
+    "tupi": "MITÃ",
+    "tupi_completo": "MITÃ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'de onde'"
+  },
+  {
+    "portugues": "mandi (peixe pequeno parecido com bagre)",
+    "tupi": "MITÃ'Ĩ",
+    "tupi_completo": "MITÃ'Ĩ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'mandi (peixe pequeno parecido com bagre)'"
+  },
+  {
+    "portugues": "mandioca / macaxeira",
+    "tupi": "MITANGWE",
+    "tupi_completo": "MITANGWE",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'mandioca / macaxeira'"
+  },
+  {
+    "portugues": "saudade / lembrança",
+    "tupi": "MOÃ",
+    "tupi_completo": "MOÃ [BA] / POÃ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'saudade / lembrança'"
+  },
+  {
+    "portugues": "casado (a)",
+    "tupi": "MOÃ",
+    "tupi_completo": "MOÃ [PY] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'casado (a)'"
+  },
+  {
+    "portugues": "brincos",
+    "tupi": "MOÃTYRÕ",
+    "tupi_completo": "MOÃTYRÕ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'brincos'"
+  },
+  {
+    "portugues": "pequeno",
+    "tupi": "MOIPORÃ",
+    "tupi_completo": "MOIPORÃ / EMOĨ PORÃ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pequeno'"
+  },
+  {
+    "portugues": "criança",
+    "tupi": "MÔKÔI",
+    "tupi_completo": "MÔKÔI [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'criança'"
+  },
+  {
+    "portugues": "neném",
+    "tupi": "MOMBE'U",
+    "tupi_completo": "MOMBE'U",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'neném'"
+  },
+  {
+    "portugues": "crianças",
+    "tupi": "MOMBO",
+    "tupi_completo": "MOMBO [BA] / OMOMBÓ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'crianças'"
+  },
+  {
+    "portugues": "xarope",
+    "tupi": "MOMBYRYÁ",
+    "tupi_completo": "MOMBYRYÁ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'xarope'"
+  },
+  {
+    "portugues": "remédio",
+    "tupi": "MOMBYRY",
+    "tupi_completo": "MOMBYRY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'remédio'"
+  },
+  {
+    "portugues": "limpar",
+    "tupi": "MONDORÓ",
+    "tupi_completo": "MONDORÓ [PY] / DJAMONDORO",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'limpar'"
+  },
+  {
+    "portugues": "guardar bem",
+    "tupi": "MONGARAÍ",
+    "tupi_completo": "MONGARAÍ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'guardar bem'"
+  },
+  {
+    "portugues": "dois",
+    "tupi": "MONGUETA",
+    "tupi_completo": "MONGUETA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'dois'"
+  },
+  {
+    "portugues": "contar / falar",
+    "tupi": "MOROTĨ",
+    "tupi_completo": "MOROTĨ [BA] / MORÕTIN [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'contar / falar'"
+  },
+  {
+    "portugues": "jogar",
+    "tupi": "MBOPI",
+    "tupi_completo": "MBOPI [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'jogar'"
+  },
+  {
+    "portugues": "km (quilômetro)",
+    "tupi": "MBA'E GWATA",
+    "tupi_completo": "MBA'E GWATA / MBOGWATAÁ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'km (quilômetro)'"
+  },
+  {
+    "portugues": "longe",
+    "tupi": "MBO'Á",
+    "tupi_completo": "MBO'Á [PI] / MBÓTY [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'longe'"
+  },
+  {
+    "portugues": "arrancar",
+    "tupi": "MBO'APY",
+    "tupi_completo": "MBO'APY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'arrancar'"
+  },
+  {
+    "portugues": "batizar / batizando",
+    "tupi": "MBO'Y",
+    "tupi_completo": "MBO'Y [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'batizar / batizando'"
+  },
+  {
+    "portugues": "conselho",
+    "tupi": "MBOAPY",
+    "tupi_completo": "MBOAPY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'conselho'"
+  },
+  {
+    "portugues": "branco (cor)",
+    "tupi": "MBAEMOKWE",
+    "tupi_completo": "MBAEMOKWE [PI][PY] / MBAMOKWÉ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'branco (cor)'"
+  },
+  {
+    "portugues": "calor",
+    "tupi": "MBAEWA",
+    "tupi_completo": "MBAEWA [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'calor'"
+  },
+  {
+    "portugues": "esposa",
+    "tupi": "MBAIPY",
+    "tupi_completo": "MBAIPY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'esposa'"
+  },
+  {
+    "portugues": "morcego",
+    "tupi": "MBARAKÁ",
+    "tupi_completo": "MBARAKÁ [PI] [PY] / BARACA [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'morcego'"
+  },
+  {
+    "portugues": "lagarta",
+    "tupi": "MBIRY",
+    "tupi_completo": "MBIRY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'lagarta'"
+  },
+  {
+    "portugues": "gasolina",
+    "tupi": "MBO'APY",
+    "tupi_completo": "MBO'APY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'gasolina'"
+  },
+  {
+    "portugues": "prender",
+    "tupi": "MBODJAPE",
+    "tupi_completo": "MBODJAPE [PI][PY] / BODJAPE [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'prender'"
+  },
+  {
+    "portugues": "café",
+    "tupi": "MBODJERÉ",
+    "tupi_completo": "MBODJERÉ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'café'"
+  },
+  {
+    "portugues": "tomar / beber",
+    "tupi": "MBOI",
+    "tupi_completo": "MBOI [PI][PY]/ BÓI [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'tomar / beber'"
+  },
+  {
+    "portugues": "colar",
+    "tupi": "MBOKÁ",
+    "tupi_completo": "MBOKÁ [PI] [PY]/ BOKA [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'colar'"
+  },
+  {
+    "portugues": "três",
+    "tupi": "MBOPU",
+    "tupi_completo": "MBOPU [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'três'"
+  },
+  {
+    "portugues": "círculo",
+    "tupi": "MBORAI",
+    "tupi_completo": "MBORAI",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'círculo'"
+  },
+  {
+    "portugues": "pão / bolo",
+    "tupi": "MBARETÉ",
+    "tupi_completo": "MBARETÉ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pão / bolo'"
+  },
+  {
+    "portugues": "chocalho / violão / maraca",
+    "tupi": "MBORÉ",
+    "tupi_completo": "MBORÉ [PI] [PY] / BORE [BA] / TAPIR [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'chocalho / violão / maraca'"
+  },
+  {
+    "portugues": "cobra",
+    "tupi": "MBAWYKY",
+    "tupi_completo": "MBAWYKY [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'cobra'"
+  },
+  {
+    "portugues": "espingarda",
+    "tupi": "MBEDJU",
+    "tupi_completo": "MBEDJU [PI][PY] / BIDJU[BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'espingarda'"
+  },
+  {
+    "portugues": "gato do mato",
+    "tupi": "MBERAẼ[PI]",
+    "tupi_completo": "MBERAẼ[PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'gato do mato'"
+  },
+  {
+    "portugues": "tocar",
+    "tupi": "MBERU",
+    "tupi_completo": "MBERU",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'tocar'"
+  },
+  {
+    "portugues": "música",
+    "tupi": "MBOTY",
+    "tupi_completo": "MBOTY / EBOTÝ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'música'"
+  },
+  {
+    "portugues": "poderoso / importante",
+    "tupi": "MBÓTY",
+    "tupi_completo": "MBÓTY [BA]/ MBO'Á [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'poderoso / importante'"
+  },
+  {
+    "portugues": "forte",
+    "tupi": "MBOU",
+    "tupi_completo": "MBOU",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'forte'"
+  },
+  {
+    "portugues": "anta",
+    "tupi": "MBOWERÁ",
+    "tupi_completo": "MBOWERÁ [PI] / MANTĨRÓ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'anta'"
+  },
+  {
+    "portugues": "trabalho",
+    "tupi": "MBOWY",
+    "tupi_completo": "MBOWY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'trabalho'"
+  },
+  {
+    "portugues": "biju",
+    "tupi": "MBOYI",
+    "tupi_completo": "MBOYI / POYIÁ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'biju'"
+  },
+  {
+    "portugues": "dá licença / esperar",
+    "tupi": "MBURURU",
+    "tupi_completo": "MBURURU [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'dá licença / esperar'"
+  },
+  {
+    "portugues": "fechar",
+    "tupi": "MBYKU",
+    "tupi_completo": "MBYKU [PI] [PY] / BYKU [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'fechar'"
+  },
+  {
+    "portugues": "prender",
+    "tupi": "MBYKU",
+    "tupi_completo": "MBYKU [PI] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'prender'"
+  },
+  {
+    "portugues": "dá / dar",
+    "tupi": "MBYTE",
+    "tupi_completo": "MBYTE",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'dá / dar'"
+  },
+  {
+    "portugues": "mosca",
+    "tupi": "NAMBI",
+    "tupi_completo": "NAMBI [BA] / INAMBI [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'mosca'"
+  },
+  {
+    "portugues": "lustrar",
+    "tupi": "NAMBITSÃ",
+    "tupi_completo": "NAMBITSÃ [PI] [BA] / MINANGÁ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'lustrar'"
+  },
+  {
+    "portugues": "quanto",
+    "tupi": "NAMBU",
+    "tupi_completo": "NAMBU [BA] / IMAMBU / INAMBÚ /INAMBU [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'quanto'"
+  },
+  {
+    "portugues": "quilo",
+    "tupi": "NARÃ",
+    "tupi_completo": "NARÃ / NARA [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'quilo'"
+  },
+  {
+    "portugues": "cozinhar",
+    "tupi": "NARÃ PE'I",
+    "tupi_completo": "NARÃ PE'I",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'cozinhar'"
+  },
+  {
+    "portugues": "raposa",
+    "tupi": "NEINK",
+    "tupi_completo": "NEINK [BA] /WOI [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'raposa'"
+  },
+  {
+    "portugues": "gambá",
+    "tupi": "NIMANGÁ",
+    "tupi_completo": "NIMANGÁ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'gambá'"
+  },
+  {
+    "portugues": "meio",
+    "tupi": "NIMBO'E",
+    "tupi_completo": "NIMBO'E / ANIMBO'É [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'meio'"
+  },
+  {
+    "portugues": "orelha",
+    "tupi": "NIMBOE'A",
+    "tupi_completo": "NIMBOE'A [PI] / NHOMBOE'A [BA] / NHOMBO'EA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'orelha'"
+  },
+  {
+    "portugues": "brincos",
+    "tupi": "NIMBOETÉ",
+    "tupi_completo": "NIMBOETÉ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'brincos'"
+  },
+  {
+    "portugues": "inhambu / nambu",
+    "tupi": "NIMBODJERÉ",
+    "tupi_completo": "NIMBODJERÉ [BA] / DJERÉ [PI][PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'inhambu / nambu'"
+  },
+  {
+    "portugues": "admirar",
+    "tupi": "NIMBYAI",
+    "tupi_completo": "NIMBYAI [BA] / NHIMBYAI [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'admirar'"
+  },
+  {
+    "portugues": "laranja",
+    "tupi": "NIMGARAI",
+    "tupi_completo": "NIMGARAI [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'laranja'"
+  },
+  {
+    "portugues": "mexerica",
+    "tupi": "NIMONGUETA",
+    "tupi_completo": "NIMONGUETA [PI] / NIMONGUETÁ [BA] / NIMÕGWETA [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'mexerica'"
+  },
+  {
+    "portugues": "logo / depressa",
+    "tupi": "NAPORAĨ",
+    "tupi_completo": "NAPORAĨ [PY] / NDAPORAĨR [BA] / NDAPORAIRY [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'logo / depressa'"
+  },
+  {
+    "portugues": "brincar",
+    "tupi": "NINGARECÓ",
+    "tupi_completo": "NINGARECÓ [BA] / NHANGAREKÓ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'brincar'"
+  },
+  {
+    "portugues": "aprender",
+    "tupi": "NO'Õ",
+    "tupi_completo": "NO'Õ [BA] [PY] / RONÕÓ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'aprender'"
+  },
+  {
+    "portugues": "professor / professora",
+    "tupi": "NONDE",
+    "tupi_completo": "NONDE [BA] / TENONDE",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'professor / professora'"
+  },
+  {
+    "portugues": "sério / sem bagunça",
+    "tupi": "NDAIKWAAIRY",
+    "tupi_completo": "NDAIKWAAIRY [PY] / NDAIKWAAI RY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'sério / sem bagunça'"
+  },
+  {
+    "portugues": "virar / rodar",
+    "tupi": "NDAPORAĨR",
+    "tupi_completo": "NDAPORAĨR [BA] / NDAPORAIRY [PI] / NAPORAĨ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'virar / rodar'"
+  },
+  {
+    "portugues": "não sei",
+    "tupi": "NDEE",
+    "tupi_completo": "NDEE",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'não sei'"
+  },
+  {
+    "portugues": "não está bom",
+    "tupi": "NDEEREKO",
+    "tupi_completo": "NDEEREKO [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'não está bom'"
+  },
+  {
+    "portugues": "você",
+    "tupi": "NDEREGWA",
+    "tupi_completo": "NDEREGWA [PY] / NDEMBAẼRA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'você'"
+  },
+  {
+    "portugues": "você tem",
+    "tupi": "NDÉREIKWAÁ",
+    "tupi_completo": "NDÉREIKWAÁ [BA] / REIKWAA [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'você tem'"
+  },
+  {
+    "portugues": "de você / seu",
+    "tupi": "NDERU",
+    "tupi_completo": "NDERU [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'de você / seu'"
+  },
+  {
+    "portugues": "você sabe?",
+    "tupi": "NDERUPIWE",
+    "tupi_completo": "NDERUPIWE [PY] / NDEREWÉ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'você sabe?'"
+  },
+  {
+    "portugues": "seu pai",
+    "tupi": "NDEWY",
+    "tupi_completo": "NDEWY [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'seu pai'"
+  },
+  {
+    "portugues": "com você",
+    "tupi": "NDIPOIRY",
+    "tupi_completo": "NDIPOIRY [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'com você'"
+  },
+  {
+    "portugues": "para você",
+    "tupi": "NDYWY",
+    "tupi_completo": "NDYWY [PY] / AÁMA [BA] / DYWYRY [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'para você'"
+  },
+  {
+    "portugues": "zero [pi] / não tem [pi] [ba]",
+    "tupi": "NHÂKYRÂ",
+    "tupi_completo": "NHÂKYRÂ / NHANKỸRÃ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'zero [pi] / não tem [pi] [ba]'"
+  },
+  {
+    "portugues": "junto / despedida",
+    "tupi": "NHAMBOATY",
+    "tupi_completo": "NHAMBOATY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'junto / despedida'"
+  },
+  {
+    "portugues": "cigarra",
+    "tupi": "NHAMBOPARÁ",
+    "tupi_completo": "NHAMBOPARÁ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'cigarra'"
+  },
+  {
+    "portugues": "língua",
+    "tupi": "NHAMBU GUASSU",
+    "tupi_completo": "NHAMBU GUASSU [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'língua'"
+  },
+  {
+    "portugues": "colher",
+    "tupi": "NHANDÉ",
+    "tupi_completo": "NHANDÉ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'colher'"
+  },
+  {
+    "portugues": "fazer certinho",
+    "tupi": "NHANDÉBAE",
+    "tupi_completo": "NHANDÉBAE [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'fazer certinho'"
+  },
+  {
+    "portugues": "macuco",
+    "tupi": "NHANDERAMOẼ",
+    "tupi_completo": "NHANDERAMOẼ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'macuco'"
+  },
+  {
+    "portugues": "nariz",
+    "tupi": "NHẼ'MĨ",
+    "tupi_completo": "NHẼ'MĨ [PY] / NHEMŨ [PI] / ONHOMI [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'nariz'"
+  },
+  {
+    "portugues": "nós",
+    "tupi": "NHANDERAMOĨ",
+    "tupi_completo": "NHANDERAMOĨ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'nós'"
+  },
+  {
+    "portugues": "esconder",
+    "tupi": "NHẼRẼ/ NHŨŨ",
+    "tupi_completo": "NHẼRẼ/ NHŨŨ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'esconder'"
+  },
+  {
+    "portugues": "nosso (a)",
+    "tupi": "NHANDERÚ",
+    "tupi_completo": "NHANDERÚ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'nosso (a)'"
+  },
+  {
+    "portugues": "velho",
+    "tupi": "NHANDEWA",
+    "tupi_completo": "NHANDEWA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'velho'"
+  },
+  {
+    "portugues": "campo",
+    "tupi": "NHANDU",
+    "tupi_completo": "NHANDU [PY] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'campo'"
+  },
+  {
+    "portugues": "fome",
+    "tupi": "NHANDY",
+    "tupi_completo": "NHANDY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'fome'"
+  },
+  {
+    "portugues": "líder espiritual / pajé",
+    "tupi": "NHANGAREKO",
+    "tupi_completo": "NHANGAREKO [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'líder espiritual / pajé'"
+  },
+  {
+    "portugues": "nhimbyai [pi] / nimbyai [ba]",
+    "tupi": "NHANGAREKÓ",
+    "tupi_completo": "NHANGAREKÓ / NINGARECÓ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'nhimbyai [pi] / nimbyai [ba]'"
+  },
+  {
+    "portugues": "nosso pai",
+    "tupi": "NHO´A´Ẽ",
+    "tupi_completo": "NHO´A´Ẽ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'nosso pai'"
+  },
+  {
+    "portugues": "aranha",
+    "tupi": "NHÕÍM",
+    "tupi_completo": "NHÕÍM [BA] / ANHÕÍM [BA] / ANHÕ [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'aranha'"
+  },
+  {
+    "portugues": "indígena",
+    "tupi": "NHOMBO'EA",
+    "tupi_completo": "NHOMBO'EA / NIMBOE'A [PI] / NHOMBOE'A [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'indígena'"
+  },
+  {
+    "portugues": "nascer",
+    "tupi": "NHONDI'A",
+    "tupi_completo": "NHONDI'A",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'nascer'"
+  },
+  {
+    "portugues": "só / somente",
+    "tupi": "NHŨŨ",
+    "tupi_completo": "NHŨŨ [PY] / NHẼRẼ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'só / somente'"
+  },
+  {
+    "portugues": "óleo",
+    "tupi": "NHANHEMBO'E",
+    "tupi_completo": "NHANHEMBO'E [PY] / NHANHEMBO'EATY [PY] / NHANHIMBO'E [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'óleo'"
+  },
+  {
+    "portugues": "professor / professora",
+    "tupi": "NHANTĨ-UM",
+    "tupi_completo": "NHANTĨ-UM",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'professor / professora'"
+  },
+  {
+    "portugues": "tomar conta",
+    "tupi": "O'A",
+    "tupi_completo": "O'A [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'tomar conta'"
+  },
+  {
+    "portugues": "proteção / proteger / cuidar",
+    "tupi": "O'AMA",
+    "tupi_completo": "O'AMA [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'proteção / proteger / cuidar'"
+  },
+  {
+    "portugues": "bagre",
+    "tupi": "O'O",
+    "tupi_completo": "O'O",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'bagre'"
+  },
+  {
+    "portugues": "campo",
+    "tupi": "O'OKWÉ",
+    "tupi_completo": "O'OKWÉ / TXO'O / O'OKWE [PI] [PY] / TSOÓ [BA] / TSOÓ [BA] / OONGWE",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'campo'"
+  },
+  {
+    "portugues": "estudar / escola / aprender",
+    "tupi": "O'U",
+    "tupi_completo": "O'U",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'estudar / escola / aprender'"
+  },
+  {
+    "portugues": "pernilongo",
+    "tupi": "OATSÁ",
+    "tupi_completo": "OATSÁ [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pernilongo'"
+  },
+  {
+    "portugues": "cair",
+    "tupi": "OBOGWÉ",
+    "tupi_completo": "OBOGWÉ [BA] / OGWE [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'cair'"
+  },
+  {
+    "portugues": "caiu",
+    "tupi": "ODJA",
+    "tupi_completo": "ODJA [PI] / DJAPEPÓ / DJAPEPÓ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'caiu'"
+  },
+  {
+    "portugues": "foi",
+    "tupi": "ODJAPÓ",
+    "tupi_completo": "ODJAPÓ [BA] / DJAPÓ / DJAPO",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'foi'"
+  },
+  {
+    "portugues": "carne",
+    "tupi": "ODJIRUWIÁ",
+    "tupi_completo": "ODJIRUWIÁ [PY] / ORY [PI] / DJEROWIÁ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'carne'"
+  },
+  {
+    "portugues": "existe / tem / vive / eu vivo",
+    "tupi": "ODJOGWA",
+    "tupi_completo": "ODJOGWA [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'existe / tem / vive / eu vivo'"
+  },
+  {
+    "portugues": "trançar",
+    "tupi": "OEDJA",
+    "tupi_completo": "OEDJA [PI] / WEDJA [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'trançar'"
+  },
+  {
+    "portugues": "pegar com as mãos",
+    "tupi": "OENDU",
+    "tupi_completo": "OENDU / ENDU [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pegar com as mãos'"
+  },
+  {
+    "portugues": "pedido de namoro",
+    "tupi": "OGUÉRU",
+    "tupi_completo": "OGUÉRU [BA] / GWERUMA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pedido de namoro'"
+  },
+  {
+    "portugues": "emprestar",
+    "tupi": "OGWE",
+    "tupi_completo": "OGWE [PI] / OBOGWÉ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'emprestar'"
+  },
+  {
+    "portugues": "querer / gostar de algo",
+    "tupi": "OGWERAA",
+    "tupi_completo": "OGWERAA [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'querer / gostar de algo'"
+  },
+  {
+    "portugues": "pegou / pegar",
+    "tupi": "OIPOÃPẼ",
+    "tupi_completo": "OIPOÃPẼ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pegou / pegar'"
+  },
+  {
+    "portugues": "comeu",
+    "tupi": "OIPORAKÁ",
+    "tupi_completo": "OIPORAKÁ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'comeu'"
+  },
+  {
+    "portugues": "passar",
+    "tupi": "OIPORU",
+    "tupi_completo": "OIPORU [PI] / IPORU",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'passar'"
+  },
+  {
+    "portugues": "quintal",
+    "tupi": "OIPOTÁ",
+    "tupi_completo": "OIPOTÁ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'quintal'"
+  },
+  {
+    "portugues": "apagou",
+    "tupi": "OIPY'Y",
+    "tupi_completo": "OIPY'Y / WIPYW [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'apagou'"
+  },
+  {
+    "portugues": "panela",
+    "tupi": "OKÁ",
+    "tupi_completo": "OKÁ [PI] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'panela'"
+  },
+  {
+    "portugues": "fazer",
+    "tupi": "ÕKÉ",
+    "tupi_completo": "ÕKÉ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'fazer'"
+  },
+  {
+    "portugues": "alegre / feliz / contente",
+    "tupi": "OKÉ",
+    "tupi_completo": "OKÉ [PI] [PY] / OQUÉ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'alegre / feliz / contente'"
+  },
+  {
+    "portugues": "assim mesmo",
+    "tupi": "ÕKÊ-REGWA",
+    "tupi_completo": "ÕKÊ-REGWA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'assim mesmo'"
+  },
+  {
+    "portugues": "chuva / chover [pi]",
+    "tupi": "ÕKÔre",
+    "tupi_completo": "ÕKÔre [PI] [PY] / ARÃI ETÉ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'chuva / chover [pi]'"
+  },
+  {
+    "portugues": "já chegou",
+    "tupi": "OKY",
+    "tupi_completo": "OKY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'já chegou'"
+  },
+  {
+    "portugues": "comprou",
+    "tupi": "OMAÊMA",
+    "tupi_completo": "OMAÊMA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'comprou'"
+  },
+  {
+    "portugues": "deixou",
+    "tupi": "OMANÔ",
+    "tupi_completo": "OMANÔ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'deixou'"
+  },
+  {
+    "portugues": "casar",
+    "tupi": "OMENDA",
+    "tupi_completo": "OMENDA [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'casar'"
+  },
+  {
+    "portugues": "jogar",
+    "tupi": "OMOMBÓ",
+    "tupi_completo": "OMOMBÓ / MOMBO [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'jogar'"
+  },
+  {
+    "portugues": "esconder",
+    "tupi": "ONHOMI",
+    "tupi_completo": "ONHOMI [BA] / NHẼ'MĨ [PY] / NHEMŨ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'esconder'"
+  },
+  {
+    "portugues": "girar (andar em círculo) / façam círculo",
+    "tupi": "ONIMBODJERÉ",
+    "tupi_completo": "ONIMBODJERÉ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'girar (andar em círculo) / façam círculo'"
+  },
+  {
+    "portugues": "ele está feliz",
+    "tupi": "OODJEROWIA",
+    "tupi_completo": "OODJEROWIA [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'ele está feliz'"
+  },
+  {
+    "portugues": "carne",
+    "tupi": "OONGWE",
+    "tupi_completo": "OONGWE / O'OKWÉ / TXO'O / O'OKWE [PI] [PY] / TSOÓ [BA] / TSOÓ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'carne'"
+  },
+  {
+    "portugues": "pediu",
+    "tupi": "OPORANDÚ",
+    "tupi_completo": "OPORANDÚ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pediu'"
+  },
+  {
+    "portugues": "ferver",
+    "tupi": "OPUPU",
+    "tupi_completo": "OPUPU",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'ferver'"
+  },
+  {
+    "portugues": "ficou",
+    "tupi": "OPYTA",
+    "tupi_completo": "OPYTA [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'ficou'"
+  },
+  {
+    "portugues": "dormir",
+    "tupi": "OQUÉ",
+    "tupi_completo": "OQUÉ [BA] / OKÉ [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'dormir'"
+  },
+  {
+    "portugues": "nós / nos",
+    "tupi": "ORÉ",
+    "tupi_completo": "ORÉ [PI] [PY] / ORE [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'nós / nos'"
+  },
+  {
+    "portugues": "ovo",
+    "tupi": "ORUPI'A",
+    "tupi_completo": "ORUPI'A / URU RUPI'A",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'ovo'"
+  },
+  {
+    "portugues": "alegre / feliz / contente",
+    "tupi": "ORY",
+    "tupi_completo": "ORY [PI]/ DJEROWIÁ / ODJIRUWIÁ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'alegre / feliz / contente'"
+  },
+  {
+    "portugues": "sair / saiu",
+    "tupi": "ÕTSÉ",
+    "tupi_completo": "ÕTSÉ [BA] / DJEPE'A [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'sair / saiu'"
+  },
+  {
+    "portugues": "veio",
+    "tupi": "OÚ",
+    "tupi_completo": "OÚ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'veio'"
+  },
+  {
+    "portugues": "vai vir",
+    "tupi": "OUTA",
+    "tupi_completo": "OUTA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'vai vir'"
+  },
+  {
+    "portugues": "azul",
+    "tupi": "ÓUY",
+    "tupi_completo": "ÓUY [BA] / OWY [PI] [PY] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'azul'"
+  },
+  {
+    "portugues": "rosto",
+    "tupi": "OWA",
+    "tupi_completo": "OWA [PI]/ ROWÁ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'rosto'"
+  },
+  {
+    "portugues": "relâmpago",
+    "tupi": "OWERÁ",
+    "tupi_completo": "OWERÁ / WERA [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'relâmpago'"
+  },
+  {
+    "portugues": "voar / voou",
+    "tupi": "OWEWÉ",
+    "tupi_completo": "OWEWÉ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'voar / voou'"
+  },
+  {
+    "portugues": "boia",
+    "tupi": "OWU",
+    "tupi_completo": "OWU [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'boia'"
+  },
+  {
+    "portugues": "azul",
+    "tupi": "OWY",
+    "tupi_completo": "OWY [PI] [PY] [BA] / ÓUY [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'azul'"
+  },
+  {
+    "portugues": "atrás da casa",
+    "tupi": "OYKUPÉ",
+    "tupi_completo": "OYKUPÉ [PI] / KYKWÉ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'atrás da casa'"
+  },
+  {
+    "portugues": "fim / final",
+    "tupi": "PY",
+    "tupi_completo": "PY [BA] / APYRÉ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'fim / final'"
+  },
+  {
+    "portugues": "peixe",
+    "tupi": "PIRA",
+    "tupi_completo": "PIRA [PI] / PIRÁ [PY] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'peixe'"
+  },
+  {
+    "portugues": "pajé",
+    "tupi": "PADJE",
+    "tupi_completo": "PADJE",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pajé'"
+  },
+  {
+    "portugues": "pescar",
+    "tupi": "PIRA'ÃGÁ",
+    "tupi_completo": "PIRA'ÃGÁ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pescar'"
+  },
+  {
+    "portugues": "banana",
+    "tupi": "PAKOWA",
+    "tupi_completo": "PAKOWA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'banana'"
+  },
+  {
+    "portugues": "cabeça de peixe",
+    "tupi": "PIRAKÃGWE",
+    "tupi_completo": "PIRAKÃGWE [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'cabeça de peixe'"
+  },
+  {
+    "portugues": "todos",
+    "tupi": "PAMÉ",
+    "tupi_completo": "PAMÉ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'todos'"
+  },
+  {
+    "portugues": "espinha de peixe",
+    "tupi": "PIRAKANGUÉ",
+    "tupi_completo": "PIRAKANGUÉ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'espinha de peixe'"
+  },
+  {
+    "portugues": "xadrez",
+    "tupi": "PARAÍ",
+    "tupi_completo": "PARAÍ / IPARÁ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'xadrez'"
+  },
+  {
+    "portugues": "seco",
+    "tupi": "PIRU",
+    "tupi_completo": "PIRU [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'seco'"
+  },
+  {
+    "portugues": "papagaio",
+    "tupi": "PARAKAU",
+    "tupi_completo": "PARAKAU [PY] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'papagaio'"
+  },
+  {
+    "portugues": "mão",
+    "tupi": "PÓ",
+    "tupi_completo": "PÓ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'mão'"
+  },
+  {
+    "portugues": "vocês",
+    "tupi": "PEÉ",
+    "tupi_completo": "PEÉ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'vocês'"
+  },
+  {
+    "portugues": "xarope",
+    "tupi": "POÃ",
+    "tupi_completo": "POÃ [PI] / MOÃ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'xarope'"
+  },
+  {
+    "portugues": "língua",
+    "tupi": "POAMPẼ[PI][PY]",
+    "tupi_completo": "POAMPẼ[PI][PY] / POÃPEN [BA] / POAPÊ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'língua'"
+  },
+  {
+    "portugues": "unha",
+    "tupi": "POAPY",
+    "tupi_completo": "POAPY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'unha'"
+  },
+  {
+    "portugues": "pedaço / metade",
+    "tupi": "PENGUÁ",
+    "tupi_completo": "PENGUÁ [BA] / PENGWE [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pedaço / metade'"
+  },
+  {
+    "portugues": "pesado",
+    "tupi": "POI",
+    "tupi_completo": "POI [PY] / IPOYI [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pesado'"
+  },
+  {
+    "portugues": "prato",
+    "tupi": "PERATÚ",
+    "tupi_completo": "PERATÚ [PI] [PY] / PREATÚ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'prato'"
+  },
+  {
+    "portugues": "borboleta / borboletinha",
+    "tupi": "POPO",
+    "tupi_completo": "POPO / POPO'I / PÔPÔ'I",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'borboleta / borboletinha'"
+  },
+  {
+    "portugues": "fumo",
+    "tupi": "PẼTÃ",
+    "tupi_completo": "PẼTÃ [PY] / PETỸ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'fumo'"
+  },
+  {
+    "portugues": "bom / bem / bonito",
+    "tupi": "PORÃ",
+    "tupi_completo": "PORÃ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'bom / bem / bonito'"
+  },
+  {
+    "portugues": "um (numeral)",
+    "tupi": "PETEĨ",
+    "tupi_completo": "PETEĨ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'um (numeral)'"
+  },
+  {
+    "portugues": "obrigado / muito bom",
+    "tupi": "PORÃ ETE",
+    "tupi_completo": "PORÃ ETE",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'obrigado / muito bom'"
+  },
+  {
+    "portugues": "fumo",
+    "tupi": "PETỸ/ PẼTÃ",
+    "tupi_completo": "PETỸ/ PẼTÃ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'fumo'"
+  },
+  {
+    "portugues": "cantar",
+    "tupi": "PORAI",
+    "tupi_completo": "PORAI [PY] / PORAĨ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'cantar'"
+  },
+  {
+    "portugues": "cachimbo",
+    "tupi": "PETYNGWÁ",
+    "tupi_completo": "PETYNGWÁ [BA] / PETYGWÁ [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'cachimbo'"
+  },
+  {
+    "portugues": "pedir",
+    "tupi": "PORÂNDU",
+    "tupi_completo": "PORÂNDU [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pedir'"
+  },
+  {
+    "portugues": "anzol",
+    "tupi": "PINDÁ",
+    "tupi_completo": "PINDÁ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'anzol'"
+  },
+  {
+    "portugues": "estourar / explodir",
+    "tupi": "PORORÓ",
+    "tupi_completo": "PORORÓ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'estourar / explodir'"
+  },
+  {
+    "portugues": "coqueiro",
+    "tupi": "PINDÓ",
+    "tupi_completo": "PINDÓ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'coqueiro'"
+  },
+  {
+    "portugues": "peito",
+    "tupi": "POTI'A",
+    "tupi_completo": "POTI'A [PI] / PÓTIÁ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'peito'"
+  },
+  {
+    "portugues": "pombo",
+    "tupi": "PYKATSU",
+    "tupi_completo": "PYKATSU [BA] / APYKATSU [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pombo'"
+  },
+  {
+    "portugues": "bravo / ruim",
+    "tupi": "POTXY",
+    "tupi_completo": "POTXY / WAÍ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'bravo / ruim'"
+  },
+  {
+    "portugues": "flor",
+    "tupi": "POTY",
+    "tupi_completo": "POTY / YWYRÁ POTI",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'flor'"
+  },
+  {
+    "portugues": "raiva / bravo",
+    "tupi": "POTXYATXI",
+    "tupi_completo": "POTXYATXI [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'raiva / bravo'"
+  },
+  {
+    "portugues": "quilo",
+    "tupi": "POYIÁ",
+    "tupi_completo": "POYIÁ / MBOYI",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'quilo'"
+  },
+  {
+    "portugues": "dedo do pé",
+    "tupi": "PYKWYÃ",
+    "tupi_completo": "PYKWYÃ [BA] / PỸTSÁ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'dedo do pé'"
+  },
+  {
+    "portugues": "prato",
+    "tupi": "PREATU",
+    "tupi_completo": "PREATU [BA] / PERATU [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'prato'"
+  },
+  {
+    "portugues": "nariz",
+    "tupi": "PYNGWA",
+    "tupi_completo": "PYNGWA [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'nariz'"
+  },
+  {
+    "portugues": "levanta / levantar",
+    "tupi": "PUÃ",
+    "tupi_completo": "PUÃ [BA] / AUPÍ [PI] [PY] / ÉWY [BA] / AWÝ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'levanta / levantar'"
+  },
+  {
+    "portugues": "tornozelo",
+    "tupi": "PYNHUÃ",
+    "tupi_completo": "PYNHUÃ [PI] / PY NHUÃ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'tornozelo'"
+  },
+  {
+    "portugues": "rir",
+    "tupi": "PUKA",
+    "tupi_completo": "PUKA [PY] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'rir'"
+  },
+  {
+    "portugues": "peido",
+    "tupi": "PYNÓ",
+    "tupi_completo": "PYNÓ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'peido'"
+  },
+  {
+    "portugues": "comprido",
+    "tupi": "PUKU",
+    "tupi_completo": "PUKU",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'comprido'"
+  },
+  {
+    "portugues": "noite",
+    "tupi": "PYNTUN",
+    "tupi_completo": "PYNTUN [BA] / PỸTŨ [PY] / PYTŨ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'noite'"
+  },
+  {
+    "portugues": "fervendo / borboleta",
+    "tupi": "PUPU",
+    "tupi_completo": "PUPU [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'fervendo / borboleta'"
+  },
+  {
+    "portugues": "pisar",
+    "tupi": "PYRU",
+    "tupi_completo": "PYRU",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pisar'"
+  },
+  {
+    "portugues": "grávida / gestante",
+    "tupi": "PURU'A",
+    "tupi_completo": "PURU'A [PI] / PURUÁ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'grávida / gestante'"
+  },
+  {
+    "portugues": "sapato",
+    "tupi": "PYRU",
+    "tupi_completo": "PYRU / PYRÚ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'sapato'"
+  },
+  {
+    "portugues": "umbigo",
+    "tupi": "PURUÃ",
+    "tupi_completo": "PURUÃ [PI] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'umbigo'"
+  },
+  {
+    "portugues": "chupar",
+    "tupi": "PYTE",
+    "tupi_completo": "PYTE [PY] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'chupar'"
+  },
+  {
+    "portugues": "pé",
+    "tupi": "PY",
+    "tupi_completo": "PY [PI] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pé'"
+  },
+  {
+    "portugues": "noite",
+    "tupi": "PỸTŨ",
+    "tupi_completo": "PỸTŨ [PY] / PYTŨ [PI] / PYNTUN [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'noite'"
+  },
+  {
+    "portugues": "tornozelo",
+    "tupi": "PY NHUÃ",
+    "tupi_completo": "PY NHUÃ / PYNHUÃ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'tornozelo'"
+  },
+  {
+    "portugues": "cera de mel",
+    "tupi": "PYY",
+    "tupi_completo": "PYY [PI] / IPYY [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'cera de mel'"
+  },
+  {
+    "portugues": "estômago",
+    "tupi": "PY'A",
+    "tupi_completo": "PY'A",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'estômago'"
+  },
+  {
+    "portugues": "novo (a)",
+    "tupi": "PYAÚ",
+    "tupi_completo": "PYAÚ [BA] / PYHAÚ [PY] / DJEWI PYAÚ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'novo (a)'"
+  },
+  {
+    "portugues": "figado",
+    "tupi": "PY'A KWE",
+    "tupi_completo": "PY'A KWE [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'figado'"
+  },
+  {
+    "portugues": "pica-pau",
+    "tupi": "PYKUÃTHIN",
+    "tupi_completo": "PYKUÃTHIN [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pica-pau'"
+  },
+  {
+    "portugues": "chulé",
+    "tupi": "PY'MẼ",
+    "tupi_completo": "PY'MẼ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'chulé'"
+  },
+  {
+    "portugues": "dente",
+    "tupi": "RAĨ",
+    "tupi_completo": "RAĨ [PI] / AĨ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'dente'"
+  },
+  {
+    "portugues": "sogro",
+    "tupi": "RAITUWY",
+    "tupi_completo": "RAITUWY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'sogro'"
+  },
+  {
+    "portugues": "igual",
+    "tupi": "RAMĨ",
+    "tupi_completo": "RAMĨ [BA] / DJOÃRI [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'igual'"
+  },
+  {
+    "portugues": "verdura",
+    "tupi": "RAONGWE",
+    "tupi_completo": "RAONGWE",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'verdura'"
+  },
+  {
+    "portugues": "filho",
+    "tupi": "RAY",
+    "tupi_completo": "RAY [PI] [BA] / GWA'Y [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'filho'"
+  },
+  {
+    "portugues": "vai vir",
+    "tupi": "REDJÚTA",
+    "tupi_completo": "REDJÚTA / EDJÚTA [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'vai vir'"
+  },
+  {
+    "portugues": "você sabe?",
+    "tupi": "REIKWAA",
+    "tupi_completo": "REIKWAA [PI] / NDÉREIKWAÁ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'você sabe?'"
+  },
+  {
+    "portugues": "já comeu",
+    "tupi": "REKARUMA",
+    "tupi_completo": "REKARUMA / EKARUMA [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'já comeu'"
+  },
+  {
+    "portugues": "aldeia / minha aldeia",
+    "tupi": "REKOA",
+    "tupi_completo": "REKOA [BA] / TEKOÁ [BA] / TEKOA [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'aldeia / minha aldeia'"
+  },
+  {
+    "portugues": "remo",
+    "tupi": "RÊMA",
+    "tupi_completo": "RÊMA / YWYRAPÁ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'remo'"
+  },
+  {
+    "portugues": "praia / areia",
+    "tupi": "REMBI",
+    "tupi_completo": "REMBI / YWYKUI",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'praia / areia'"
+  },
+  {
+    "portugues": "irmãzinha",
+    "tupi": "RÊNDY'I",
+    "tupi_completo": "RÊNDY'I [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'irmãzinha'"
+  },
+  {
+    "portugues": "nome",
+    "tupi": "RERY",
+    "tupi_completo": "RERY / ERY / ERÝ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'nome'"
+  },
+  {
+    "portugues": "sogra",
+    "tupi": "RHAITXÓ",
+    "tupi_completo": "RHAITXÓ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'sogra'"
+  },
+  {
+    "portugues": "cunhado (a)",
+    "tupi": "RHOWADJÁ",
+    "tupi_completo": "RHOWADJÁ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'cunhado (a)'"
+  },
+  {
+    "portugues": "minha irmã (dito pelo homem)",
+    "tupi": "RINDY",
+    "tupi_completo": "RINDY [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'minha irmã (dito pelo homem)'"
+  },
+  {
+    "portugues": "irmã mais velha",
+    "tupi": "RIKÉY",
+    "tupi_completo": "RIKÉY [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'irmã mais velha'"
+  },
+  {
+    "portugues": "frio",
+    "tupi": "RO'Y",
+    "tupi_completo": "RO'Y [PI] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'frio'"
+  },
+  {
+    "portugues": "gelado",
+    "tupi": "RO'YTSA",
+    "tupi_completo": "RO'YTSA [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'gelado'"
+  },
+  {
+    "portugues": "juntar",
+    "tupi": "RONÕÓ",
+    "tupi_completo": "RONÕÓ [BA] / NO'Õ [BA] [Py]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'juntar'"
+  },
+  {
+    "portugues": "rosto / cara / face",
+    "tupi": "ROWÁ",
+    "tupi_completo": "ROWÁ [BA] /.OWA [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'rosto / cara / face'"
+  },
+  {
+    "portugues": "floresta / mata grande",
+    "tupi": "RUTSÚ",
+    "tupi_completo": "RUTSÚ [BA] / KA'AGWY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'floresta / mata grande'"
+  },
+  {
+    "portugues": "pai",
+    "tupi": "RY",
+    "tupi_completo": "RY [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pai'"
+  },
+  {
+    "portugues": "barriga",
+    "tupi": "RY'E",
+    "tupi_completo": "RY'E [PI] / YÉ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'barriga'"
+  },
+  {
+    "portugues": "inhame",
+    "tupi": "TADJÁ",
+    "tupi_completo": "TADJÁ / INHAME [BA] [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'inhame'"
+  },
+  {
+    "portugues": "porco do mato",
+    "tupi": "TADJATSÚ",
+    "tupi_completo": "TADJATSÚ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'porco do mato'"
+  },
+  {
+    "portugues": "gavião",
+    "tupi": "TAGUATÓ",
+    "tupi_completo": "TAGUATÓ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'gavião'"
+  },
+  {
+    "portugues": "joelho",
+    "tupi": "TAKÃ",
+    "tupi_completo": "TAKÃ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'joelho'"
+  },
+  {
+    "portugues": "taquara grande",
+    "tupi": "TAKWARUTSU",
+    "tupi_completo": "TAKWARUTSU [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'taquara grande'"
+  },
+  {
+    "portugues": "caminho",
+    "tupi": "TAPE",
+    "tupi_completo": "TAPE [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'caminho'"
+  },
+  {
+    "portugues": "anta",
+    "tupi": "TAPIR",
+    "tupi_completo": "TAPIR [BA] / MBORÉ [PI] [PY] / BORE [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'anta'"
+  },
+  {
+    "portugues": "coelho",
+    "tupi": "TAPITI",
+    "tupi_completo": "TAPITI",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'coelho'"
+  },
+  {
+    "portugues": "barata",
+    "tupi": "TARAWE",
+    "tupi_completo": "TARAWE / TARAWÉ [PI] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'barata'"
+  },
+  {
+    "portugues": "fogo",
+    "tupi": "TATÁ",
+    "tupi_completo": "TATÁ [PI] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'fogo'"
+  },
+  {
+    "portugues": "fósforo",
+    "tupi": "TATAAA",
+    "tupi_completo": "TATAAA [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'fósforo'"
+  },
+  {
+    "portugues": "luz",
+    "tupi": "TATAENDY",
+    "tupi_completo": "TATAENDY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'luz'"
+  },
+  {
+    "portugues": "tatu",
+    "tupi": "TATU",
+    "tupi_completo": "TATU",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'tatu'"
+  },
+  {
+    "portugues": "formiga",
+    "tupi": "TAY",
+    "tupi_completo": "TAY [PI] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'formiga'"
+  },
+  {
+    "portugues": "lagarto",
+    "tupi": "TEDJU",
+    "tupi_completo": "TEDJU",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'lagarto'"
+  },
+  {
+    "portugues": "aldeia / minha aldeia",
+    "tupi": "TEKOA",
+    "tupi_completo": "TEKOA [PI] / REKOA [BA] / TEKOÁ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'aldeia / minha aldeia'"
+  },
+  {
+    "portugues": "comida / alimento",
+    "tupi": "TEMBI'U",
+    "tupi_completo": "TEMBI'U",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'comida / alimento'"
+  },
+  {
+    "portugues": "verdade",
+    "tupi": "TENGWAETÉ",
+    "tupi_completo": "TENGWAETÉ [PI]/ TENGWA / AWETÉ [PI][PY] / TENGUÁ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'verdade'"
+  },
+  {
+    "portugues": "frente",
+    "tupi": "TENONDE",
+    "tupi_completo": "TENONDE / NONDE [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'frente'"
+  },
+  {
+    "portugues": "vai",
+    "tupi": "TEREO",
+    "tupi_completo": "TEREO [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'vai'"
+  },
+  {
+    "portugues": "gavião",
+    "tupi": "TAGUATÓ",
+    "tupi_completo": "TAGUATÓ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'gavião'"
+  },
+  {
+    "portugues": "pena",
+    "tupi": "TIRÕ",
+    "tupi_completo": "TIRÕ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pena'"
+  },
+  {
+    "portugues": "tié (pássaro imitador)",
+    "tupi": "TIÉ",
+    "tupi_completo": "TIÉ [BA] / TXAWARÉ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'tié (pássaro imitador)'"
+  },
+  {
+    "portugues": "deixa",
+    "tupi": "TOWERY",
+    "tupi_completo": "TOWERY [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'deixa'"
+  },
+  {
+    "portugues": "tucano",
+    "tupi": "TUKÃ",
+    "tupi_completo": "TUKÃ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'tucano'"
+  },
+  {
+    "portugues": "fibra retirada da folha do coquinho",
+    "tupi": "TUKŨ",
+    "tupi_completo": "TUKŨ [PI] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'fibra retirada da folha do coquinho'"
+  },
+  {
+    "portugues": "força espiritual",
+    "tupi": "TUKUMBÓ",
+    "tupi_completo": "TUKUMBÓ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'força espiritual'"
+  },
+  {
+    "portugues": "cama",
+    "tupi": "TUPÁ",
+    "tupi_completo": "TUPÁ [PI] / KAMÃ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'cama'"
+  },
+  {
+    "portugues": "onça",
+    "tupi": "TUTY",
+    "tupi_completo": "TUTY / DJAGWA / DJAGWARETE",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'onça'"
+  },
+  {
+    "portugues": "grande",
+    "tupi": "TUWITXA",
+    "tupi_completo": "TUWITXA / GWATSU",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'grande'"
+  },
+  {
+    "portugues": "avó",
+    "tupi": "TXAÍ",
+    "tupi_completo": "TXAÍ [BA] / DJARYI [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'avó'"
+  },
+  {
+    "portugues": "gota",
+    "tupi": "TYKY",
+    "tupi_completo": "TYKY [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'gota'"
+  },
+  {
+    "portugues": "perna",
+    "tupi": "TYMA",
+    "tupi_completo": "TYMA [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'perna'"
+  },
+  {
+    "portugues": "calça",
+    "tupi": "TYMÁYRE",
+    "tupi_completo": "TYMÁYRE [PI]/ TYMỸRUM [BA] / TYMYRŨ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'calça'"
+  },
+  {
+    "portugues": "vestido",
+    "tupi": "TYPYDJAÁ",
+    "tupi_completo": "TYPYDJAÁ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'vestido'"
+  },
+  {
+    "portugues": "olhos",
+    "tupi": "TSA",
+    "tupi_completo": "TSA [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'olhos'"
+  },
+  {
+    "portugues": "sal",
+    "tupi": "TSAÁ",
+    "tupi_completo": "TSAÁ [PI] [BA] / DJUKY [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'sal'"
+  },
+  {
+    "portugues": "olho puxado",
+    "tupi": "TSAPIKWÁ",
+    "tupi_completo": "TSAPIKWÁ [BA] / TSAPIWA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'olho puxado'"
+  },
+  {
+    "portugues": "saracura",
+    "tupi": "TSARAKU",
+    "tupi_completo": "TSARAKU [BA] / ARAKU",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'saracura'"
+  },
+  {
+    "portugues": "minha mãe",
+    "tupi": "TSETSY",
+    "tupi_completo": "TSETSY [PI] / TXETSY [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'minha mãe'"
+  },
+  {
+    "portugues": "carne",
+    "tupi": "TSOÓ",
+    "tupi_completo": "TSOÓ [BA] / O'OKWÉ / TXO'O / O'OKWE [PI] [PY] / OONGWE",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'carne'"
+  },
+  {
+    "portugues": "porco",
+    "tupi": "TSUGWAI",
+    "tupi_completo": "TSUGWAI",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'porco'"
+  },
+  {
+    "portugues": "surucuá",
+    "tupi": "TSURUKU'Á",
+    "tupi_completo": "TSURUKU'Á",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'surucuá'"
+  },
+  {
+    "portugues": "morde",
+    "tupi": "TSU'U",
+    "tupi_completo": "TSU'U [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'morde'"
+  },
+  {
+    "portugues": "mãe",
+    "tupi": "TSY[BA]",
+    "tupi_completo": "TSY[BA] / A'I [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'mãe'"
+  },
+  {
+    "portugues": "madrinha",
+    "tupi": "TSYÃGA",
+    "tupi_completo": "TSYÃGA [BA] / TXANGÁ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'madrinha'"
+  },
+  {
+    "portugues": "escorrer",
+    "tupi": "TSYRY",
+    "tupi_completo": "TSYRY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'escorrer'"
+  },
+  {
+    "portugues": "chegar para lá",
+    "tupi": "TSYRYRY",
+    "tupi_completo": "TSYRYRY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'chegar para lá'"
+  },
+  {
+    "portugues": "avó",
+    "tupi": "TXAI",
+    "tupi_completo": "TXAI [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'avó'"
+  },
+  {
+    "portugues": "cuidado",
+    "tupi": "TXAKEKE",
+    "tupi_completo": "TXAKEKE",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'cuidado'"
+  },
+  {
+    "portugues": "homem branco (uma pessoa só)",
+    "tupi": "TXAMOĨ",
+    "tupi_completo": "TXAMOĨ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'homem branco (uma pessoa só)'"
+  },
+  {
+    "portugues": "madrinha",
+    "tupi": "TXANGÁ",
+    "tupi_completo": "TXANGÁ [PI] / TSYÃGA [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'madrinha'"
+  },
+  {
+    "portugues": "tié (pássaro imitador)",
+    "tupi": "TXAWARÉ",
+    "tupi_completo": "TXAWARÉ [PI] / TIÉ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'tié (pássaro imitador)'"
+  },
+  {
+    "portugues": "eu já estou indo",
+    "tupi": "TXE A'Ý AATAMA",
+    "tupi_completo": "TXE A'Ý AATAMA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'eu já estou indo'"
+  },
+  {
+    "portugues": "mais velha / minha avó",
+    "tupi": "TXEDJARYI",
+    "tupi_completo": "TXEDJARYI [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'mais velha / minha avó'"
+  },
+  {
+    "portugues": "eu",
+    "tupi": "TXEE",
+    "tupi_completo": "TXEE [PI] / TXEÉ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'eu'"
+  },
+  {
+    "portugues": "meu pé",
+    "tupi": "TXEPY",
+    "tupi_completo": "TXEPY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'meu pé'"
+  },
+  {
+    "portugues": "meu dente",
+    "tupi": "TXERAĨ",
+    "tupi_completo": "TXERAĨ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'meu dente'"
+  },
+  {
+    "portugues": "mais velho / meu avô / pajé",
+    "tupi": "TXERAMOĨ",
+    "tupi_completo": "TXERAMOĨ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'mais velho / meu avô / pajé'"
+  },
+  {
+    "portugues": "meu filho (para homem)",
+    "tupi": "TXERAY",
+    "tupi_completo": "TXERAY [BA] / TXERA'Y [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'meu filho (para homem)'"
+  },
+  {
+    "portugues": "minha casa",
+    "tupi": "TXERENDA",
+    "tupi_completo": "TXERENDA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'minha casa'"
+  },
+  {
+    "portugues": "meu nome",
+    "tupi": "TXERERY",
+    "tupi_completo": "TXERERY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'meu nome'"
+  },
+  {
+    "portugues": "comigo",
+    "tupi": "TXEREWE",
+    "tupi_completo": "TXEREWE",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'comigo'"
+  },
+  {
+    "portugues": "meu pai",
+    "tupi": "TXERU",
+    "tupi_completo": "TXERU",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'meu pai'"
+  },
+  {
+    "portugues": "minha mãe",
+    "tupi": "TXETSY",
+    "tupi_completo": "TXETSY [BA] / TSETSY [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'minha mãe'"
+  },
+  {
+    "portugues": "meu tio",
+    "tupi": "TXETUTY",
+    "tupi_completo": "TXETUTY [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'meu tio'"
+  },
+  {
+    "portugues": "gato",
+    "tupi": "TXIWI",
+    "tupi_completo": "TXIWI [PI] / TIWI [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'gato'"
+  },
+  {
+    "portugues": "carne",
+    "tupi": "TXO'O",
+    "tupi_completo": "TXO'O / OONGWE / O'OKWÉ / O'OKWE [PI] [PY] / TSOÓ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'carne'"
+  },
+  {
+    "portugues": "comida típica tupi (feita de banana verde)",
+    "tupi": "TXU'Ũ",
+    "tupi_completo": "TXU'Ũ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'comida típica tupi (feita de banana verde)'"
+  },
+  {
+    "portugues": "tia",
+    "tupi": "TXY'Y",
+    "tupi_completo": "TXY'Y",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'tia'"
+  },
+  {
+    "portugues": "preto",
+    "tupi": "Ũ'Ũ",
+    "tupi_completo": "Ũ'Ũ [PY] / ŨŨ [PI] / UYN [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'preto'"
+  },
+  {
+    "portugues": "tronco esquelético",
+    "tupi": "UMBY",
+    "tupi_completo": "UMBY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'tronco esquelético'"
+  },
+  {
+    "portugues": "galinha",
+    "tupi": "URU",
+    "tupi_completo": "URU [BA] / URU-KUNHÃ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'galinha'"
+  },
+  {
+    "portugues": "urubu",
+    "tupi": "URUŨ",
+    "tupi_completo": "URUŨ [BA] / YRUWY [BA] [PI]/ URUWU [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'urubu'"
+  },
+  {
+    "portugues": "pena de galinha",
+    "tupi": "URU RAGWE",
+    "tupi_completo": "URU RAGWE",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pena de galinha'"
+  },
+  {
+    "portugues": "ovo",
+    "tupi": "URU URPI'A",
+    "tupi_completo": "URU URPI'A / ORUPI'A",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'ovo'"
+  },
+  {
+    "portugues": "coruja",
+    "tupi": "URUKUREA",
+    "tupi_completo": "URUKUREA [BA] / URU KURE'A [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'coruja'"
+  },
+  {
+    "portugues": "pintinho / pinto",
+    "tupi": "URURAY",
+    "tupi_completo": "URURAY [BA] / URU-RAY [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pintinho / pinto'"
+  },
+  {
+    "portugues": "galo",
+    "tupi": "URUTUDJA",
+    "tupi_completo": "URUTUDJA [J] / URU TUDJÁ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'galo'"
+  },
+  {
+    "portugues": "coxa",
+    "tupi": "UWY",
+    "tupi_completo": "UWY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'coxa'"
+  },
+  {
+    "portugues": "flecha",
+    "tupi": "UY",
+    "tupi_completo": "UY [BA] / U'Y [PI] [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'flecha'"
+  },
+  {
+    "portugues": "bravo / ruim",
+    "tupi": "WAÍ",
+    "tupi_completo": "WAÍ [BA] / POTXY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'bravo / ruim'"
+  },
+  {
+    "portugues": "feio",
+    "tupi": "WAIRII",
+    "tupi_completo": "WAIRII",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'feio'"
+  },
+  {
+    "portugues": "vaca",
+    "tupi": "WAKA",
+    "tupi_completo": "WAKA [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'vaca'"
+  },
+  {
+    "portugues": "coco",
+    "tupi": "WÃMPẼ[PI]",
+    "tupi_completo": "WÃMPẼ[PI] / WÃPĨ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'coco'"
+  },
+  {
+    "portugues": "jabuticaba",
+    "tupi": "WAPURÚ",
+    "tupi_completo": "WAPURÚ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'jabuticaba'"
+  },
+  {
+    "portugues": "quem",
+    "tupi": "WAWÃ",
+    "tupi_completo": "WAWÃ [PI] / MAÃ [BA] / MAWÃ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'quem'"
+  },
+  {
+    "portugues": "deixou",
+    "tupi": "WEDJA",
+    "tupi_completo": "WEDJA [BA] / OEDJA [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'deixou'"
+  },
+  {
+    "portugues": "relâmpago",
+    "tupi": "WERA",
+    "tupi_completo": "WERA [BA] / OWERÁ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'relâmpago'"
+  },
+  {
+    "portugues": "televisão",
+    "tupi": "WERA-WERA",
+    "tupi_completo": "WERA-WERA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'televisão'"
+  },
+  {
+    "portugues": "pegou / pegar",
+    "tupi": "WIPYW",
+    "tupi_completo": "WIPYW [BA] / OIPY'Y",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pegou / pegar'"
+  },
+  {
+    "portugues": "logo / depressa",
+    "tupi": "WOI",
+    "tupi_completo": "WOI [PI] / NEINK [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'logo / depressa'"
+  },
+  {
+    "portugues": "festa / acostumar [py]",
+    "tupi": "WY'AA",
+    "tupi_completo": "WY'AA [PI] / AWY'AA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'festa / acostumar [py]'"
+  },
+  {
+    "portugues": "madeira",
+    "tupi": "WYRÁ",
+    "tupi_completo": "WYRÁ [BA] / YWYRÁ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'madeira'"
+  },
+  {
+    "portugues": "fruta",
+    "tupi": "WYRA'A",
+    "tupi_completo": "WYRA'A / YWYRA'Á / AÁ / YWYRA'A [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'fruta'"
+  },
+  {
+    "portugues": "zarabatana",
+    "tupi": "WYRA-PEDJUÁ",
+    "tupi_completo": "WYRA-PEDJUÁ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'zarabatana'"
+  },
+  {
+    "portugues": "água",
+    "tupi": "Y'Y",
+    "tupi_completo": "Y'Y [PI] / YY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'água'"
+  },
+  {
+    "portugues": "xarope ou água doce",
+    "tupi": "YRE'Ẽ[PI]",
+    "tupi_completo": "YRE'Ẽ[PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'xarope ou água doce'"
+  },
+  {
+    "portugues": "jarro",
+    "tupi": "Y'Y MOIA",
+    "tupi_completo": "Y'Y MOIA [PI] / YRU",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'jarro'"
+  },
+  {
+    "portugues": "beira do rio",
+    "tupi": "YREMBÉ",
+    "tupi_completo": "YREMBÉ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'beira do rio'"
+  },
+  {
+    "portugues": "riacho / cachoeira",
+    "tupi": "YRETSÁ",
+    "tupi_completo": "YRETSÁ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'riacho / cachoeira'"
+  },
+  {
+    "portugues": "olho da água",
+    "tupi": "YAKÃ",
+    "tupi_completo": "YAKÃ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'olho da água'"
+  },
+  {
+    "portugues": "lama",
+    "tupi": "YAPÓ",
+    "tupi_completo": "YAPÓ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'lama'"
+  },
+  {
+    "portugues": "jarro",
+    "tupi": "YAPUI",
+    "tupi_completo": "YAPUI [PY] / TUPÃ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'jarro'"
+  },
+  {
+    "portugues": "trovão",
+    "tupi": "YÃRÃKATY",
+    "tupi_completo": "YÃRÃKATY [PY] / YWATÉ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'trovão'"
+  },
+  {
+    "portugues": "urubu",
+    "tupi": "YRUWY",
+    "tupi_completo": "YRUWY [BA] [PI] / URUWU [PI] / URUŨ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'urubu'"
+  },
+  {
+    "portugues": "alto",
+    "tupi": "YRWÉ",
+    "tupi_completo": "YRWÉ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'alto'"
+  },
+  {
+    "portugues": "lagoa",
+    "tupi": "YGWATSU",
+    "tupi_completo": "YGWATSU",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'lagoa'"
+  },
+  {
+    "portugues": "cipó",
+    "tupi": "YTSÍPO",
+    "tupi_completo": "YTSÍPO [PY] [PI] / YTSYPÓ [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'cipó'"
+  },
+  {
+    "portugues": "rio grande",
+    "tupi": "YKWÁ",
+    "tupi_completo": "YKWÁ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'rio grande'"
+  },
+  {
+    "portugues": "bicheira",
+    "tupi": "YTSOU",
+    "tupi_completo": "YTSOU [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'bicheira'"
+  },
+  {
+    "portugues": "lugar onde se lava louça, roupa ou pega água",
+    "tupi": "YKWÉ",
+    "tupi_completo": "YKWÉ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'lugar onde se lava louça, roupa ou pega água'"
+  },
+  {
+    "portugues": "lagarta",
+    "tupi": "YTSOY",
+    "tupi_completo": "YTSOY [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'lagarta'"
+  },
+  {
+    "portugues": "alto / no alto [pi]",
+    "tupi": "YWATÉ",
+    "tupi_completo": "YWATÉ [PI] / YÃRÃKATY [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'alto / no alto [pi]'"
+  },
+  {
+    "portugues": "igarapé / córrego",
+    "tupi": "YMA",
+    "tupi_completo": "YMA [BA] YMÃ [PY] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'igarapé / córrego'"
+  },
+  {
+    "portugues": "antigo",
+    "tupi": "YMÁDJE",
+    "tupi_completo": "YMÁDJE",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'antigo'"
+  },
+  {
+    "portugues": "nascente",
+    "tupi": "YWÚ",
+    "tupi_completo": "YWÚ / YWY [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'nascente'"
+  },
+  {
+    "portugues": "no passado",
+    "tupi": "YMANGWARE",
+    "tupi_completo": "YMANGWARE",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'no passado'"
+  },
+  {
+    "portugues": "terra",
+    "tupi": "YWY",
+    "tupi_completo": "YWY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'terra'"
+  },
+  {
+    "portugues": "antigamente / antigo",
+    "tupi": "YWYKUI",
+    "tupi_completo": "YWYKUI / REMBI",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'antigamente / antigo'"
+  },
+  {
+    "portugues": "animal",
+    "tupi": "YMBÁ",
+    "tupi_completo": "YMBÁ [PY]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'animal'"
+  },
+  {
+    "portugues": "praia / areia",
+    "tupi": "YWYPORY",
+    "tupi_completo": "YWYPORY [PI] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'praia / areia'"
+  },
+  {
+    "portugues": "pato",
+    "tupi": "YPE",
+    "tupi_completo": "YPE [PI] / YPÉ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'pato'"
+  },
+  {
+    "portugues": "não-índio",
+    "tupi": "YWYRA MBARAKÁ",
+    "tupi_completo": "YWYRA MBARAKÁ [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'não-índio'"
+  },
+  {
+    "portugues": "começo / começar / iniciar",
+    "tupi": "YPY",
+    "tupi_completo": "YPY [BA] / IDJYPY [PI] / AWAYPY [PI]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'começo / começar / iniciar'"
+  },
+  {
+    "portugues": "violão",
+    "tupi": "YWYRA",
+    "tupi_completo": "YWYRA / YWYRÁ [PI] [BA]",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'violão'"
+  },
+  {
+    "portugues": "mar",
+    "tupi": "YRAMOĨ",
+    "tupi_completo": "YRAMOĨ",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'mar'"
+  },
+  {
+    "portugues": "árvore / madeira",
+    "tupi": "YWIRAPÁ",
+    "tupi_completo": "YWIRAPÁ [PI] / RÊMA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'árvore / madeira'"
+  },
+  {
+    "portugues": "flor",
+    "tupi": "YWYRÁ POTI",
+    "tupi_completo": "YWYRÁ POTI / POTY",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'flor'"
+  },
+  {
+    "portugues": "remo",
+    "tupi": "YWYRA'Á",
+    "tupi_completo": "YWYRA'Á / AÁ / YWYRA'A [J] / WYRA'A",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'remo'"
+  },
+  {
+    "portugues": "fruta",
+    "tupi": "YWYRAPÁ",
+    "tupi_completo": "YWYRAPÁ [PI] / RÊMA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'fruta'"
+  },
+  {
+    "portugues": "remo",
+    "tupi": "YY KARAI OUPI",
+    "tupi_completo": "YY KARAI OUPI",
+    "categoria": "geral",
+    "explicacao": "Palavra em Tupi-Guarani para 'remo'"
+  }
+]

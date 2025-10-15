@@ -1,0 +1,226 @@
+[
+  {
+    "portugues": "Ele gosta",
+    "terena": "AHÁ’AXO",
+    "terena_completo": "AHÁ’AXO",
+    "categoria": "geral",
+    "explicacao": "Palavra em Terena para 'Ele gosta'"
+  },
+  {
+    "portugues": "Enxada",
+    "terena": "ÁHARA",
+    "terena_completo": "ÁHARA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Terena para 'Enxada'"
+  },
+  {
+    "portugues": "Desejo",
+    "terena": "AHÂTI",
+    "terena_completo": "AHÂTI",
+    "categoria": "geral",
+    "explicacao": "Palavra em Terena para 'Desejo'"
+  },
+  {
+    "portugues": "Esfregar no corpo",
+    "terena": "AHI’ÓKOVATI",
+    "terena_completo": "AHI’ÓKOVATI",
+    "categoria": "geral",
+    "explicacao": "Palavra em Terena para 'Esfregar no corpo'"
+  },
+  {
+    "portugues": "Ele (a) está tomando banho",
+    "terena": "AHÍKOVOTI",
+    "terena_completo": "AHÍKOVOTI",
+    "categoria": "geral",
+    "explicacao": "Palavra em Terena para 'Ele (a) está tomando banho'"
+  },
+  {
+    "portugues": "Empregado / servo",
+    "terena": "AHÍNOÊTI",
+    "terena_completo": "AHÍNOÊTI",
+    "categoria": "geral",
+    "explicacao": "Palavra em Terena para 'Empregado / servo'"
+  },
+  {
+    "portugues": "Craque / bom de bola",
+    "terena": "AHÚKOTI EPOÉKE",
+    "terena_completo": "AHÚKOTI EPOÉKE",
+    "categoria": "geral",
+    "explicacao": "Palavra em Terena para 'Craque / bom de bola'"
+  },
+  {
+    "portugues": "Está ralando",
+    "terena": "AÍKOTI",
+    "terena_completo": "AÍKOTI",
+    "categoria": "geral",
+    "explicacao": "Palavra em Terena para 'Está ralando'"
+  },
+  {
+    "portugues": "Obrigado",
+    "terena": "AÍNAPO YÁKOE",
+    "terena_completo": "AÍNAPO YÁKOE",
+    "categoria": "geral",
+    "explicacao": "Palavra em Terena para 'Obrigado'"
+  },
+  {
+    "portugues": "Expressão usada quando a pessoa se machuca ou se machuca",
+    "terena": "AKAKAI",
+    "terena_completo": "AKAKAI",
+    "categoria": "geral",
+    "explicacao": "Expressão usada quando a pessoa se machuca ou se machuca"
+  },
+  {
+    "portugues": "Semente de fruta",
+    "terena": "ÁKE",
+    "terena_completo": "ÁKE",
+    "categoria": "geral",
+    "explicacao": "Palavra em Terena para 'Semente de fruta'"
+  },
+  {
+    "portugues": "Semente de planta",
+    "terena": "AKE NONETI",
+    "terena_completo": "AKE NONETI",
+    "categoria": "geral",
+    "explicacao": "Palavra em Terena para 'Semente de planta'"  
+  },
+  {
+    "portugues": "Música dele (a)",
+    "terena": "AKÉNE",
+    "terena_completo": "AKÉNE",
+    "categoria": "geral",
+    "explicacao": "Palavra em Terena para 'Música dele (a)'"
+  },
+  {
+    "portugues": "Atrás",
+    "terena": "AKÉNEKE",
+    "terena_completo": "AKÉNEKE",
+    "categoria": "geral",
+    "explicacao": "Palavra em Terena para 'Atrás'"
+  },
+  {
+    "portugues": "Música / Cantiga",
+    "terena": "AKENÉTI",
+    "terena_completo": "AKENÉTI",
+    "categoria": "geral",
+    "explicacao": "Palavra em Terena para 'Música / Cantiga'"
+  },
+  {
+    "portugues": "Munição",
+    "terena": "AKÊTI",
+    "terena_completo": "AKÊTI",
+    "categoria": "geral",
+    "explicacao": "Palavra em Terena para 'Munição'"
+  },
+  {
+    "portugues": "Não é grande",
+    "terena": "AKO ÁHANAI",
+    "terena_completo": "AKO ÁHANAI",
+    "categoria": "geral",
+    "explicacao": "Palavra em Terena para 'Não é grande'"
+  },
+  {
+    "portugues": "Bem perto",
+    "terena": "AKO AHIKAPU",
+    "terena_completo": "AKO AHIKAPU",
+    "categoria": "geral",
+    "explicacao": "Palavra em Terena para 'Bem perto'"
+  },
+  {
+    "portugues": "Não toma banho",
+    "terena": "AKO ÁHIKAPU",
+    "terena_completo": "AKO ÁHIKAPU",
+    "categoria": "geral",
+    "explicacao": "Palavra em Terena para 'Não toma banho'"
+  },
+  {
+    "portugues": "Ela é feia",
+    "terena": "AKO AÍXOKE",
+    "terena_completo": "AKO AÍXOKE",
+    "categoria": "geral",
+    "explicacao": "Palavra em Terena para 'Obrigado'"
+  },
+  {
+    "portugues": "Não dá frutas",
+    "terena": "AKO AKÁHAI",
+    "terena_completo": "AKO AKÁHAI",
+    "categoria": "geral",
+    "explicacao": "Palavra em Terena para 'Não da frutas'"
+  },
+  {
+    "portugues": "Não está bom",
+    "terena": "AKO ÁUNATI",
+    "terena_completo": "AKO ÁUNATI",
+    "categoria": "geral",
+    "explicacao": "Palavra em Terena para 'Não está bom'"
+  },
+  {
+    "portugues": "Não tem velocidade",
+    "terena": "AKO ÁXUXAPA",
+    "terena_completo": "AKO ÁXUXAPA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Terena para 'Não tem velocidade'"
+  },
+  {
+    "portugues": "Sempre vem visitar",
+    "terena": "AKÓ ÁYAKUYEAVI",
+    "terena_completo": "AKÓ ÁYAKUYEAVI",
+    "categoria": "geral",
+    "explicacao": "Palavra em Terena para 'Sempre vem visitar'"
+  },
+  {
+    "portugues": "Ele não sabe",
+    "terena": "AKO ÉXA",
+    "terena_completo": "AKO ÉXA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Terena para 'Ele não sabe'"
+  },
+  {
+    "portugues": "Não escuta",
+    "terena": "AKO KÂMA",
+    "terena_completo": "AKO KÂMA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Terena para 'Não escuta'"
+  },
+  {
+    "portugues": "Muito longe",
+    "terena": "AKO MALÍKA",
+    "terena_completo": "AKO MALÍKA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Terena para 'Muito longe'"
+  },
+  {
+    "portugues": "Não temos força",
+    "terena": "AKO VÁXUNA",
+    "terena_completo": "AKO VÁXUNA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Terena para 'Não temos força'"
+  },
+  {
+    "portugues": "Tudo bem / De nada",
+    "terena": "AKO YUVÂTI",
+    "terena_completo": "AKO YUVÂTI",
+    "categoria": "geral",
+    "explicacao": "Palavra em Terena para 'Tudo bem / De nada'"
+  },
+  {
+    "portugues": "Não tem mais",
+    "terena": "AKÓ’OTINE / AKÓ’OTINEMAKA / ÁKO’ON",
+    "terena_completo": "AKÓ’OTINE / AKÓ’OTINEMAKA / ÁKO’ONE",
+    "categoria": "geral",
+    "explicacao": "Palavra em Terena para 'Não tem mais'"
+  },
+  {
+    "portugues": "Não sei",
+    "terena": "AKÓ’ÉNJA",
+    "terena_completo": "AKÓ’ÉNJA",
+    "categoria": "geral",
+    "explicacao": "Palavra em Terena para 'Não sei'"
+  },
+  {
+    "portugues": "Não",
+    "terena": "AKO’O",
+    "terena_completo": "AKO’O",
+    "categoria": "geral",
+    "explicacao": "Palavra em Terena para 'Não'"
+  }
+]
